@@ -1,0 +1,103 @@
+/* ==========================================================
+   UNIFIED GLASS FOOTER
+   ========================================================== */
+
+.site-footer {
+  width: min(var(--max-width), calc(100% - var(--gutter) * 2));
+  margin: var(--space-xl) auto var(--space-2xl);
+  border-radius: var(--radius-2xl);
+  background: var(--footer-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--footer-border);
+  box-shadow: var(--footer-shadow);
+  padding: var(--space-xl) var(--space-2xl);
+  position: relative;
+  z-index: 10;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-lg) var(--space-xl);
+}
+
+.foot-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.foot-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.foot-legal {
+  font-size: var(--font-sm);
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.foot-link {
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-decoration-color: rgba(242, 106, 10, 0.4);
+  text-underline-offset: 3px;
+  transition: color var(--transition-fast);
+}
+
+.foot-link:hover {
+  color: var(--primary-accent);
+}
+
+.foot-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  list-style: none;
+}
+
+.foot-nav a {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  font-weight: var(--fw-medium);
+  transition: color var(--transition-fast);
+}
+
+.foot-nav a:hover {
+  color: var(--primary-accent);
+}
+
+.foot-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.foot-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.foot-chip:hover {
+  border-color: var(--primary-accent);
+  color: var(--primary-accent);
+}
+
+@media (max-width: 768px) {
+  .site-footer { padding: var(--space-lg); }
+  .foot { flex-direction: column; align-items: flex-start; }
+}

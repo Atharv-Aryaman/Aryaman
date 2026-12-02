@@ -1,0 +1,78 @@
+/* ==========================================================
+   CTA BAND & ABOUT SECTION
+   ========================================================== */
+
+.cta-band-card {
+  padding: clamp(28px, 4vw, 48px);
+  border-radius: var(--radius-3xl);
+  background: var(--accent-card-bg);
+  border: 1px solid var(--accent-card-border);
+  box-shadow: var(--shadow-glass);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xl);
+}
+
+.cta-band-copy h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.15rem);
+  font-weight: var(--fw-bold);
+  margin-bottom: 6px;
+}
+
+.cta-band-copy p {
+  font-size: var(--font-base);
+  color: var(--text-secondary);
+}
+
+.about-panel {
+  padding: clamp(24px, 4vw, 44px);
+  border-radius: var(--radius-3xl);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--shadow-glass);
+}
+
+.about-text {
+  max-width: 780px;
+  margin: 0 auto var(--space-2xl);
+  text-align: center;
+  font-size: var(--font-lg);
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.num-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.num-tile {
+  padding: var(--space-xl);
+  border-radius: var(--radius-2xl);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+.num-tile .big {
+  font-family: var(--font-family-mono);
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  font-weight: var(--fw-bold);
+  color: var(--primary-accent);
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.num-tile .lbl {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  font-weight: var(--fw-medium);
+}
+
+@media (max-width: 720px) {
+  .num-tiles { grid-template-columns: 1fr; }
+}

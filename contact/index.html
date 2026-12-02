@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Contact Us | Aryaman Technologies Pune</title>
+  <meta name="description"
+    content="Contact Aryaman Technologies Private Limited in Pune for Mechanical, Civil, GIS, Generative CAD, and Custom Software enquiries." />
+  <link rel="icon" type="image/png" href="../images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("Aryaman_theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <canvas id="clothGridCanvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <header class="header-floating">
+    <div class="nav-capsule">
+      <a href="../" class="logo" aria-label="Aryaman Technologies Pvt. Ltd. — Home">
+        <span class="logo-badge">
+          <img src="../images/aryaman-technologies-pvt-ltd.png" alt="Aryaman Technologies Pvt. Ltd." class="app-logo light-logo" />
+          <img src="../images/aryaman-technologies-pvt-ltd-dark.png" alt="Aryaman Technologies Pvt. Ltd." class="app-logo dark-logo" />
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="../#expertise">Expertise</a></li>
+          <li><a href="../#products">Products</a></li>
+          <li><a href="../#solutions">Solutions</a></li>
+          <li><a href="../#about">About</a></li>
+          <li><a href="../#why">Why Aryaman</a></li>
+          <li><a href="../#faq">FAQs</a></li>
+          <li><a href="./" class="active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle dark/light theme">
+          <span class="theme-toggle-icon">
+            <svg class="sun-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4.5" fill="currentColor"></circle>
+              <line x1="12" y1="1.5" x2="12" y2="3.5"></line>
+              <line x1="12" y1="20.5" x2="12" y2="22.5"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1.5" y1="12" x2="3.5" y2="12"></line>
+              <line x1="20.5" y1="12" x2="22.5" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"></path>
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobileNavDrawer">
+          <i class="bi bi-list menu-icon-open" aria-hidden="true"></i>
+          <i class="bi bi-x-lg menu-icon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="../#expertise">Expertise <i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="../#products">Products <i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="../#solutions">Solutions <i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="../#about">About <i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="./" class="active">Contact <i class="bi bi-chevron-right"></i></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">Contact Aryaman Technologies</span>
+          <h1 class="sec-title">Start a Conversation</h1>
+          <p class="sec-sub">Whether you need engineering design software, consultancy for a plant project, GIS mapping services, or a custom technology platform — our Pune team is ready to assist.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="c-card full">
+              <div class="c-card-head">
+                <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                <h4>Visit Us</h4>
+              </div>
+              <p>S. No. 44, Plot No. 22, Navsahyadri Society, Near Tal Hospital, Karvenagar, Pune – 411052, Maharashtra, India</p>
+            </div>
+
+            <div class="c-card">
+              <div class="c-card-head">
+                <i class="bi bi-telephone" aria-hidden="true"></i>
+                <h4>Call Us</h4>
+              </div>
+              <a href="tel:+912025462557">+91 20 2546 2557</a>
+            </div>
+
+            <div class="c-card">
+              <div class="c-card-head">
+                <i class="bi bi-clock" aria-hidden="true"></i>
+                <h4>Office Hours</h4>
+              </div>
+              <p>Mon – Fri<br />8:00 AM – 5:00 PM IST</p>
+            </div>
+
+            <div class="c-card full">
+              <div class="c-card-head">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <h4>Email Us</h4>
+              </div>
+              <a href="mailto:mail@aryamantechnologies.com">mail@aryamantechnologies.com</a>
+              <a href="mailto:dhananjay@aryamantechnologies.com">dhananjay@aryamantechnologies.com</a>
+            </div>
+          </div>
+
+          <form class="contact-form-card" id="inquiryForm" novalidate>
+            <h3>Send an Engineering Enquiry</h3>
+            <p>Select your domain and tell us about your requirements.</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="inqName">Your Name *</label>
+                <input type="text" id="inqName" name="name" placeholder="e.g. Rajesh Kulkarni" required />
+              </div>
+              <div class="form-group">
+                <label for="inqEmail">Work Email *</label>
+                <input type="email" id="inqEmail" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="inqDomain">Domain *</label>
+                <select id="inqDomain" name="domain" required>
+                  <option value="">Select a domain…</option>
+                  <option value="Mechanical Design Software">Mechanical Design Software</option>
+                  <option value="Civil Engineering / Culvert Design">Civil Engineering / Culvert Design</option>
+                  <option value="GIS &amp; Land Mapping">GIS &amp; Land Mapping</option>
+                  <option value="Generative CAD / DesignFoundry">Generative CAD / DesignFoundry</option>
+                  <option value="Interactive ERP / Custom Software">Interactive ERP / Custom Software</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="inqCompany">Company / Organization</label>
+                <input type="text" id="inqCompany" name="company" placeholder="Optional" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inqMessage">Project Details *</label>
+              <textarea id="inqMessage" name="message" rows="4" placeholder="Tell us about your equipment, CAD platform, GIS project, or software needs…" required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <i class="bi bi-envelope-paper" aria-hidden="true"></i> Send Enquiry
+              </button>
+              <a class="btn btn-ghost" href="../">
+                <i class="bi bi-arrow-left" aria-hidden="true"></i> Back to Home
+              </a>
+            </div>
+
+            <div class="form-status" id="inquiryStatus" hidden role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot">
+      <div class="foot-brand">
+        <a href="../" class="foot-logo-wrap" aria-label="Aryaman Technologies Home">
+          <span class="logo-badge">
+            <img src="../images/aryaman-technologies-pvt-ltd.png" alt="Aryaman Technologies Pvt. Ltd." class="app-logo light-logo" />
+            <img src="../images/aryaman-technologies-pvt-ltd-dark.png" alt="Aryaman Technologies Pvt. Ltd." class="app-logo dark-logo" />
+          </span>
+        </a>
+        <p class="foot-legal">
+          &copy; <span id="yr">2026</span>
+          <a class="foot-link" href="https://www.aryamantechnologies.com">Aryaman Technologies Private Limited</a>
+          &middot; CIN: U74999PN2018PTC175883<br />
+          Karvenagar, Pune – 411052, Maharashtra, India
+        </p>
+      </div>
+      <div class="foot-right">
+        <a class="foot-chip" href="mailto:mail@aryamantechnologies.com">
+          <i class="bi bi-envelope" aria-hidden="true"></i> mail@aryamantechnologies.com
+        </a>
+        <a class="foot-chip" href="tel:+912025462557">
+          <i class="bi bi-telephone" aria-hidden="true"></i> +91 20 2546 2557
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/site.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+
+</html>

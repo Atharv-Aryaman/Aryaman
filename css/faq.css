@@ -1,0 +1,62 @@
+/* ==========================================================
+   ACCESSIBLE FAQ ACCORDION
+   ========================================================== */
+
+.faq-list {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  border-radius: var(--radius-xl);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  overflow: hidden;
+  transition: border-color var(--transition-fast);
+}
+
+.faq-item[data-open="true"] {
+  border-color: var(--primary-accent);
+}
+
+.faq-q {
+  width: 100%;
+  padding: 18px 22px;
+  background: transparent;
+  border: 0;
+  color: var(--text-head);
+  font-family: var(--font-family);
+  font-size: var(--font-base);
+  font-weight: var(--fw-semibold);
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-q i {
+  font-size: 1.15rem;
+  color: var(--primary-accent);
+  transition: transform var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.faq-q[aria-expanded="true"] i {
+  transform: rotate(45deg);
+}
+
+.faq-a {
+  padding: 0 22px 20px;
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+  line-height: 1.7;
+}
+
+.faq-a[hidden] {
+  display: none;
+}
