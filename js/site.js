@@ -386,7 +386,6 @@
           dot.classList.toggle("is-active", dot.getAttribute("data-hero-domain") === domain);
         });
         if (pill && meta[domain]) {
-          pill.setAttribute("data-open", domain);
           if (pillLabel) pillLabel.textContent = meta[domain].label;
           if (pillIcon) pillIcon.className = meta[domain].icon;
         }
@@ -417,6 +416,15 @@
           startAutoCycle();
         });
       });
+
+      if (pill) {
+        pill.addEventListener("click", function () {
+          stopAutoCycle();
+          activeIndex = (activeIndex + 1) % domains.length;
+          setDomain(domains[activeIndex]);
+          startAutoCycle();
+        });
+      }
 
       setDomain(domains[0]);
       startAutoCycle();
