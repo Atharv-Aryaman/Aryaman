@@ -421,5 +421,43 @@
       setDomain(domains[0]);
       startAutoCycle();
     })();
+
+    // 9. About Us Metric Count-Up
+    (function initAboutCounters() {
+      var counters = document.querySelectorAll(".num-tile .big[data-count]");
+      if (!counters.length || !("IntersectionObserver" in window)) return;
+
+      var countObserver = new IntersectionObserver(
+        function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            var target = parseInt(el.getAttribute("data-count"), 10);
+            if (isNaN(target)) return;
+
+            var start = 0;
+            var duration = 900;
+            var startTime = performance.now();
+
+            function step(now) {
+              var progress = Math.min((now - startTime) / duration, 1);
+              var eased = 1 - Math.pow(1 - progress, 3);
+              el.textContent = Math.round(start + (target - start) * eased) + "+";
+              if (progress < 1) {
+                requestAnimationFrame(step);
+              }
+            }
+
+            requestAnimationFrame(step);
+            obs.unobserve(el);
+          });
+        },
+        { threshold: 0.35 }
+      );
+
+      counters.forEach(function (c) {
+        countObserver.observe(c);
+      });
+    })();
   });
 })(window, document);

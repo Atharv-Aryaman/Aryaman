@@ -41,28 +41,64 @@
       });
     });
 
-    // Mechanical Category Filters
+    // Mechanical Category Filters + 3-Row "See More" Limit
     var filterButtons = document.querySelectorAll("#mechFilters [data-filter]");
     var mechCards = document.querySelectorAll("#mechServiceGrid .service-card");
+    var mechMoreBtn = document.getElementById("mechMoreBtn");
+    var mechMoreWrap = mechMoreBtn ? mechMoreBtn.parentElement : null;
+    var INITIAL_LIMIT = 6; // 3 rows × 2 columns
+    var activeFilter = "all";
+    var isExpanded = false;
+
+    function renderMechanicalGrid() {
+      var visibleCount = 0;
+      mechCards.forEach(function (card) {
+        var cats = (card.getAttribute("data-cat") || "").split(/\s+/);
+        var matchesFilter = activeFilter === "all" || cats.indexOf(activeFilter) !== -1;
+
+        if (!matchesFilter) {
+          card.setAttribute("hidden", "");
+          return;
+        }
+
+        if (activeFilter === "all" && !isExpanded && visibleCount >= INITIAL_LIMIT) {
+          card.setAttribute("hidden", "");
+        } else {
+          card.removeAttribute("hidden");
+        }
+        visibleCount++;
+      });
+
+      if (mechMoreWrap && mechMoreBtn) {
+        if (activeFilter === "all" && visibleCount > INITIAL_LIMIT) {
+          mechMoreWrap.removeAttribute("hidden");
+          mechMoreBtn.setAttribute("aria-expanded", isExpanded ? "true" : "false");
+          mechMoreBtn.querySelector("span").textContent = isExpanded
+            ? "Show Less"
+            : "See More (" + (visibleCount - INITIAL_LIMIT) + " more)";
+        } else {
+          mechMoreWrap.setAttribute("hidden", "");
+        }
+      }
+    }
 
     filterButtons.forEach(function (btn) {
       btn.addEventListener("click", function () {
-        var filter = btn.getAttribute("data-filter");
-
+        activeFilter = btn.getAttribute("data-filter");
         filterButtons.forEach(function (b) {
           b.classList.toggle("active", b === btn);
         });
-
-        mechCards.forEach(function (card) {
-          var cats = (card.getAttribute("data-cat") || "").split(/\s+/);
-          var show = filter === "all" || cats.indexOf(filter) !== -1;
-          if (show) {
-            card.removeAttribute("hidden");
-          } else {
-            card.setAttribute("hidden", "");
-          }
-        });
+        renderMechanicalGrid();
       });
     });
+
+    if (mechMoreBtn) {
+      mechMoreBtn.addEventListener("click", function () {
+        isExpanded = !isExpanded;
+        renderMechanicalGrid();
+      });
+    }
+
+    renderMechanicalGrid();
   });
 })(document);

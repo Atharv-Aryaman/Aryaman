@@ -72,13 +72,14 @@
   --max-width: 1200px;
   --gutter: max(18px, env(safe-area-inset-left, 0px));
   --gutter-r: max(18px, env(safe-area-inset-right, 0px));
-  --section-pad-top: clamp(32px, 5vh, 56px);
-  --section-pad-bottom: clamp(36px, 6vh, 72px);
+  --section-pad-top: clamp(16px, 2.5vh, 28px);
+  --section-pad-bottom: clamp(32px, 5vh, 52px);
   --section-min-height: calc(100vh - var(--navbar-height));
   --section-scroll-margin: var(--navbar-height);
   --hero-pad-top: calc(var(--navbar-height) + var(--section-pad-top));
   --transition-fast: 0.2s ease;
   --transition-normal: 0.3s ease;
+  --sol-rail-width: 260px;
 }
 
 /* ==========================================

@@ -68,7 +68,6 @@
           <li><a href="#about">About</a></li>
           <li><a href="#why">Why Aryaman</a></li>
           <li><a href="#faq">FAQs</a></li>
-          <li><a href="contact/">Contact</a></li>
         </ul>
       </nav>
 
@@ -113,7 +112,7 @@
         <li><a href="#about">About <i class="bi bi-chevron-right"></i></a></li>
         <li><a href="#why">Why Aryaman <i class="bi bi-chevron-right"></i></a></li>
         <li><a href="#faq">FAQs <i class="bi bi-chevron-right"></i></a></li>
-        <li><a href="contact/">Contact Page <i class="bi bi-chevron-right"></i></a></li>
+
         <li><a href="#contact" class="mobile-drawer-cta">Get in Touch</a></li>
       </ul>
     </div>
@@ -328,264 +327,369 @@
         </div>
 
         <div class="sol-stage">
+          <!-- LEFT RAIL -->
           <div class="sol-tabs" role="tablist" aria-label="Solution Domains">
             <button type="button" class="sol-tab-btn active" id="tab-mechanical" data-tab="mechanical" role="tab"
               aria-selected="true" aria-controls="sol-mechanical">
-              <i class="bi bi-gear" aria-hidden="true"></i> Mechanical
+              <i class="bi bi-gear" aria-hidden="true"></i>
+              <div><strong>Mechanical</strong></div>
             </button>
             <button type="button" class="sol-tab-btn" id="tab-civil" data-tab="civil" role="tab" aria-selected="false"
               aria-controls="sol-civil">
-              <i class="bi bi-building" aria-hidden="true"></i> Civil
+              <i class="bi bi-building" aria-hidden="true"></i>
+              <div><strong>Civil</strong></div>
             </button>
             <button type="button" class="sol-tab-btn" id="tab-gis" data-tab="gis" role="tab" aria-selected="false"
               aria-controls="sol-gis">
-              <i class="bi bi-map" aria-hidden="true"></i> GIS
+              <i class="bi bi-map" aria-hidden="true"></i>
+              <div><strong>GIS</strong></div>
             </button>
             <button type="button" class="sol-tab-btn" id="tab-software" data-tab="software" role="tab"
               aria-selected="false" aria-controls="sol-software">
-              <i class="bi bi-code-square" aria-hidden="true"></i> Software
+              <i class="bi bi-code-square" aria-hidden="true"></i>
+              <div><strong>Software</strong></div>
             </button>
           </div>
 
-          <!-- MECHANICAL PANEL -->
-          <div class="sol-panel" id="sol-mechanical" role="tabpanel" aria-labelledby="tab-mechanical">
-            <div class="sol-panel-head">
-              <h3>Mechanical Solutions</h3>
-              <p>Purpose-built, code-compliant design tools for pressure equipment, material handling, and air systems —
-                generating full calculation reports and fabrication drawings.</p>
-            </div>
-
-            <div class="sol-filters" id="mechFilters" role="group" aria-label="Filter Mechanical Products">
-              <button type="button" class="filter-pill active" data-filter="all">All Products</button>
-              <button type="button" class="filter-pill" data-filter="process">Process Equipment</button>
-              <button type="button" class="filter-pill" data-filter="air">Air &amp; Gas System</button>
-              <button type="button" class="filter-pill" data-filter="material">Material Handling</button>
-              <button type="button" class="filter-pill" data-filter="auto">Automation</button>
-            </div>
-
-            <div class="service-grid" id="mechServiceGrid">
-              <article class="service-card" data-cat="process">
-                <div class="service-icon"><i class="bi bi-database" aria-hidden="true"></i></div>
-                <h4>Storage Tank Design (API 650)</h4>
-                <p>API 650 compliant vertical storage tank design software with full calculation output.</p>
-              </article>
-              <article class="service-card" data-cat="process">
-                <div class="service-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></div>
-                <h4>Pressure Vessel Design</h4>
-                <p>ASME / IS code-based pressure vessel analysis and structural design.</p>
-              </article>
-              <article class="service-card" data-cat="material">
-                <div class="service-icon"><i class="bi bi-arrow-repeat" aria-hidden="true"></i></div>
-                <h4>Screw Conveyor Design</h4>
-                <p>Complete engineering calculation, sizing, and layout design.</p>
-              </article>
-              <article class="service-card" data-cat="air">
-                <div class="service-icon"><i class="bi bi-fan" aria-hidden="true"></i></div>
-                <h4>Axial Fan Design</h4>
-                <p>Performance curves, blade design, and structural analysis.</p>
-              </article>
-              <article class="service-card" data-cat="air">
-                <div class="service-icon"><i class="bi bi-sliders" aria-hidden="true"></i></div>
-                <h4>Damper Design</h4>
-                <p>Industrial damper sizing, selection, and mechanical design.</p>
-              </article>
-              <article class="service-card" data-cat="air">
-                <div class="service-icon"><i class="bi bi-wind" aria-hidden="true"></i></div>
-                <h4>Bag Filter Design</h4>
-                <p>Air pollution control equipment — bag filter sizing and design.</p>
-              </article>
-              <article class="service-card" data-cat="process">
-                <div class="service-icon"><i class="bi bi-droplet-half" aria-hidden="true"></i></div>
-                <h4>Paint Booth Design</h4>
-                <p>Dry type and wet type paint booth design and layout design.</p>
-              </article>
-              <article class="service-card" data-cat="air">
-                <div class="service-icon"><i class="bi bi-cloud-fog2" aria-hidden="true"></i></div>
-                <h4>Scrubber Design</h4>
-                <p>Gas and wet scrubbing systems design and engineering.</p>
-              </article>
-              <article class="service-card" data-cat="material auto">
-                <div class="service-icon"><i class="bi bi-boxes" aria-hidden="true"></i></div>
-                <h4>Part Sorting System</h4>
-                <p>Automated part sorting system design and plant layout.</p>
-              </article>
-              <article class="service-card" data-cat="auto">
-                <div class="service-icon"><i class="bi bi-scissors" aria-hidden="true"></i></div>
-                <h4>Metal Part Cutting – DIN File Generator</h4>
-                <p>CNC cutting DIN file generation software for metal fabrication.</p>
-              </article>
-            </div>
-
-            <div class="copilot-box" id="designfoundry-workflow">
-              <div class="copilot-box-head">
-                <div>
-                  <h4><i class="bi bi-diagram-3" style="color:var(--primary-accent)"></i> DesignFoundry — Automated
-                    Engineering Workflow</h4>
-                  <span class="mono" style="color:var(--text-muted)">5-Step Input to Manufacturing Output</span>
-                </div>
-                <a href="https://atharv-aryaman.github.io/DesignFoundry-static/" target="_blank"
-                  rel="noopener noreferrer" class="service-link">
-                  Explore DesignFoundry <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-                </a>
+          <!-- RIGHT PANELS -->
+          <div class="sol-panels">
+            <!-- MECHANICAL -->
+            <div class="sol-panel" id="sol-mechanical" role="tabpanel" aria-labelledby="tab-mechanical">
+              <div class="sol-panel-head">
+                <h3>Mechanical Solutions</h3>
+                <p>Code-compliant engineering design tools outputting full calculation reports &amp; fabrication
+                  drawings.</p>
               </div>
-              <div class="cp-steps">
-                <div class="cp-step">
-                  <span class="cp-step-num">STEP 01</span>
-                  <i class="bi bi-sliders" aria-hidden="true"></i>
-                  <h5>Design Inputs</h5>
-                </div>
-                <div class="cp-step">
-                  <span class="cp-step-num">STEP 02</span>
-                  <i class="bi bi-calculator" aria-hidden="true"></i>
-                  <h5>Design Calculations</h5>
-                </div>
-                <div class="cp-step">
-                  <span class="cp-step-num">STEP 03</span>
-                  <i class="bi bi-box" aria-hidden="true"></i>
-                  <h5>3D Model</h5>
-                </div>
-                <div class="cp-step">
-                  <span class="cp-step-num">STEP 04</span>
-                  <i class="bi bi-rulers" aria-hidden="true"></i>
-                  <h5>2D Drawing</h5>
-                </div>
-                <div class="cp-step">
-                  <span class="cp-step-num">STEP 05</span>
-                  <i class="bi bi-list-check" aria-hidden="true"></i>
-                  <h5>BOM</h5>
-                </div>
+
+              <div class="sol-filters" id="mechFilters" role="group" aria-label="Filter Mechanical Products">
+                <button type="button" class="filter-pill active" data-filter="all">All Products</button>
+                <button type="button" class="filter-pill" data-filter="process">Process Equipment</button>
+                <button type="button" class="filter-pill" data-filter="air">Air &amp; Gas System</button>
+                <button type="button" class="filter-pill" data-filter="material">Material Handling</button>
+                <button type="button" class="filter-pill" data-filter="auto">Automation</button>
               </div>
-            </div>
-          </div>
 
-          <!-- CIVIL PANEL -->
-          <div class="sol-panel" id="sol-civil" role="tabpanel" aria-labelledby="tab-civil" hidden>
-            <div class="sol-panel-head">
-              <h3>Civil Solutions</h3>
-              <p>Comprehensive culvert design systems for road infrastructure, from single-pipe culverts to complete
-                multi-culvert design.</p>
-            </div>
+              <div class="service-grid" id="mechServiceGrid">
+                <article class="service-card" data-cat="process">
+                  <div class="service-icon"><i class="bi bi-database" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Storage Tank Design</h4><span class="service-spec">API 650</span>
+                    </div>
+                    <p>Vertical tank sizing, calc sheets &amp; drawings.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="process">
+                  <div class="service-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Pressure Vessel Design</h4><span class="service-spec">ASME / IS</span>
+                    </div>
+                    <p>Code-based stress analysis &amp; structural design.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="material">
+                  <div class="service-icon"><i class="bi bi-arrow-repeat" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Screw Conveyor Design</h4><span class="service-spec">Material</span>
+                    </div>
+                    <p>Throughput sizing, flight calc &amp; layout.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="air">
+                  <div class="service-icon"><i class="bi bi-fan" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Axial Fan Design</h4><span class="service-spec">Air &amp; Gas</span>
+                    </div>
+                    <p>Performance curves, blade &amp; structural design.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="air">
+                  <div class="service-icon"><i class="bi bi-sliders" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Damper Design</h4><span class="service-spec">Air &amp; Gas</span>
+                    </div>
+                    <p>Industrial sizing, selection &amp; linkage design.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="air">
+                  <div class="service-icon"><i class="bi bi-wind" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Bag Filter Design</h4><span class="service-spec">Pollution</span>
+                    </div>
+                    <p>Air pollution control sizing &amp; housing layout.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="process">
+                  <div class="service-icon"><i class="bi bi-droplet-half" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Paint Booth Design</h4><span class="service-spec">Dry / Wet</span>
+                    </div>
+                    <p>Airflow engineering &amp; booth plant layout.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="air">
+                  <div class="service-icon"><i class="bi bi-cloud-fog2" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Scrubber Design</h4><span class="service-spec">Gas / Wet</span>
+                    </div>
+                    <p>Gas &amp; wet scrubbing vessel engineering.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="material auto">
+                  <div class="service-icon"><i class="bi bi-boxes" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Part Sorting System</h4><span class="service-spec">Automation</span>
+                    </div>
+                    <p>Automated sorting &amp; plant layout design.</p>
+                  </div>
+                </article>
+                <article class="service-card" data-cat="auto">
+                  <div class="service-icon"><i class="bi bi-scissors" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>DIN File Generator</h4><span class="service-spec">CNC Cutting</span>
+                    </div>
+                    <p>Fabrication-ready CNC metal cutting paths.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="mech-more-wrap">
+                <button type="button" class="filter-pill mech-more-btn" id="mechMoreBtn" aria-expanded="false">
+                  <span>See More</span>
+                  <i class="bi bi-chevron-down" aria-hidden="true"></i>
+                </button>
+              </div>
 
-            <div class="service-grid cols-4">
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-circle" aria-hidden="true"></i></div>
-                <h4>Single-Pipe Culvert Design</h4>
-                <p>Design of single-pipe culverts for road infrastructure, compliant with IS code.</p>
-              </article>
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-grid-1x2" aria-hidden="true"></i></div>
-                <h4>Multi-Culvert System Design</h4>
-                <p>Complete multi-culvert system design for highway and road projects.</p>
-              </article>
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-water" aria-hidden="true"></i></div>
-                <h4>Survey &amp; Hydrological Inputs</h4>
-                <p>Designs driven directly by field survey data and hydrological inputs.</p>
-              </article>
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-patch-check" aria-hidden="true"></i></div>
-                <h4>IS Code Compliance</h4>
-                <p>Culvert designs follow IS code standards with full calculation output.</p>
-              </article>
-            </div>
-          </div>
-
-          <!-- GIS PANEL -->
-          <div class="sol-panel" id="sol-gis" role="tabpanel" aria-labelledby="tab-gis" hidden>
-            <div class="sol-panel-head">
-              <h3>GIS Solutions</h3>
-              <p>Large-scale geo-referencing and land record management projects completed across Maharashtra for
-                government bodies and municipal corporations.</p>
-            </div>
-
-            <div class="stat-cards">
-              <article class="stat-card">
-                <span class="stat-badge">850 Villages</span>
-                <h4>PMRDA</h4>
-                <p>Land record conversion and geo-referencing for Pune Metropolitan Region Development Authority — one of
-                  the largest GIS mapping exercises in the region.</p>
-              </article>
-              <article class="stat-card">
-                <span class="stat-badge">50 Villages</span>
-                <h4>Nagpur NMC</h4>
-                <p>ELU and PLU survey mapping for Nagpur Municipal Corporation — providing detailed land use data for
-                  urban planning and development control.</p>
-              </article>
-              <article class="stat-card">
-                <span class="stat-badge">11 Villages</span>
-                <h4>Pune PMC</h4>
-                <p>Existing and Proposed Land Use mapping for Pune Municipal Corporation supporting statutory planning
-                  and development control.</p>
-              </article>
-              <article class="stat-card">
-                <span class="stat-badge">District-Wide</span>
-                <h4>Jalna District</h4>
-                <p>Complete government land mapping for Jalna District — including the PAVITRA (now Bhu Drushti)
-                  platform for transparent land governance.</p>
-              </article>
-            </div>
-
-            <div class="award-box">
-              <div class="award-icon"><i class="bi bi-award" aria-hidden="true"></i></div>
-              <div>
-                <h4>SKOCH Award: Semi-Finalist Recognition</h4>
-                <p>Our PAVITRA platform for Jalna District, now expanded as Bhu Drushti, received recognition for
-                  innovation in digital governance and transparent land record management across Maharashtra.</p>
+              <div class="copilot-box" id="designfoundry-workflow">
+                <div class="copilot-box-head">
+                  <div>
+                    <h4><i class="bi bi-diagram-3" style="color:var(--primary-accent)"></i> DesignFoundry — Automated
+                      Engineering Workflow</h4>
+                    <span class="mono" style="color:var(--text-muted)">5-Step Input to Manufacturing Output</span>
+                  </div>
+                  <a href="https://YOUR-DESIGNSFOUNDRY-URL" target="_blank" rel="noopener noreferrer"
+                    class="service-link">
+                    Explore DesignFoundry <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+                <div class="cp-steps">
+                  <div class="cp-step">
+                    <span class="cp-step-num">STEP 01</span>
+                    <i class="bi bi-sliders" aria-hidden="true"></i>
+                    <h5>Design Inputs</h5>
+                  </div>
+                  <div class="cp-step">
+                    <span class="cp-step-num">STEP 02</span>
+                    <i class="bi bi-calculator" aria-hidden="true"></i>
+                    <h5>Design Calculations</h5>
+                  </div>
+                  <div class="cp-step">
+                    <span class="cp-step-num">STEP 03</span>
+                    <i class="bi bi-box" aria-hidden="true"></i>
+                    <h5>3D Model</h5>
+                  </div>
+                  <div class="cp-step">
+                    <span class="cp-step-num">STEP 04</span>
+                    <i class="bi bi-rulers" aria-hidden="true"></i>
+                    <h5>2D Drawing</h5>
+                  </div>
+                  <div class="cp-step">
+                    <span class="cp-step-num">STEP 05</span>
+                    <i class="bi bi-list-check" aria-hidden="true"></i>
+                    <h5>BOM</h5>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
 
-          <!-- SOFTWARE PANEL -->
-          <div class="sol-panel" id="sol-software" role="tabpanel" aria-labelledby="tab-software" hidden>
-            <div class="sol-panel-head">
-              <h3>Software Solutions</h3>
-              <p>Physics-informed AI, Generative CAD systems (including DesignFoundry), interactive business systems,
-                custom engineering platforms, and web applications tailored to client workflows.</p>
+            <!-- CIVIL -->
+            <div class="sol-panel" id="sol-civil" role="tabpanel" aria-labelledby="tab-civil" hidden>
+              <div class="sol-panel-head">
+                <h3>Civil Solutions</h3>
+                <p>IS-code culvert design systems for highway and road infrastructure.</p>
+              </div>
+              <div class="service-grid">
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-circle" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Single-Pipe Culvert</h4><span class="service-spec">IS Code</span>
+                    </div>
+                    <p>Road drainage sizing &amp; structural drawings.</p>
+                  </div>
+                </article>
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-grid-1x2" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Multi-Culvert System</h4><span class="service-spec">IS Code</span>
+                    </div>
+                    <p>Multi-cell highway &amp; road culvert design.</p>
+                  </div>
+                </article>
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-water" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Survey &amp; Hydrology</h4><span class="service-spec">Field Data</span>
+                    </div>
+                    <p>Topographic &amp; runoff-driven input engine.</p>
+                  </div>
+                </article>
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-patch-check" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Automated Reports</h4><span class="service-spec">Full Output</span>
+                    </div>
+                    <p>IS-compliant calculation sheets &amp; GA drawings.</p>
+                  </div>
+                </article>
+              </div>
             </div>
 
-            <div class="service-grid cols-3">
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-cpu" aria-hidden="true"></i></div>
-                <h4>Physics-Informed AI</h4>
-                <p>AI models guided by engineering physics for faster design checks and simulation.</p>
-              </article>
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-box" aria-hidden="true"></i></div>
-                <h4>Generative CAD System</h4>
-                <p>Takes a customer enquiry through to drawings, manufacturing processes, and BOM in minutes.</p>
-                <a href="https://YOUR-DESIGNSFOUNDRY-URL" target="_blank" rel="noopener noreferrer"
-                  class="service-link">
-                  Explore DesignFoundry <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-                </a>
-              </article>
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-window-stack" aria-hidden="true"></i></div>
-                <h4>Custom Engineering Platforms</h4>
-                <p>Web applications and platforms tailored to specialized engineering workflows.</p>
-              </article>
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-lightning-charge" aria-hidden="true"></i></div>
-                <h4>Urja Render Farm</h4>
-                <p>Custom distributed rendering software platform delivered by Aryaman Technologies.</p>
-              </article>
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-bounding-box" aria-hidden="true"></i></div>
-                <h4>Batimat Sheet Metal Development</h4>
-                <p>Specialized sheet metal development software delivered by Aryaman Technologies.</p>
-              </article>
-              <article class="service-card">
-                <div class="service-icon"><i class="bi bi-kanban" aria-hidden="true"></i></div>
-                <h4>Interactive ERP System</h4>
-                <p>A practical, interactive replacement for legacy ERP built for small and medium-scale industries.</p>
-              </article>
+            <!-- GIS PANEL -->
+            <div class="sol-panel" id="sol-gis" role="tabpanel" aria-labelledby="tab-gis" hidden>
+              <div class="sol-panel-head">
+                <h3>GIS Solutions</h3>
+                <p>Large-scale geo-referencing &amp; land record platforms for government bodies across Maharashtra.</p>
+              </div>
+
+              <div class="stat-cards">
+                <article class="stat-card">
+                  <div class="stat-card-top">
+                    <h4>PMRDA</h4>
+                    <span class="stat-badge">850 Villages</span>
+                  </div>
+                  <p>Land record conversion &amp; geo-referencing for Pune Metropolitan Region Development Authority.
+                  </p>
+                </article>
+                <article class="stat-card">
+                  <div class="stat-card-top">
+                    <h4>Nagpur NMC</h4>
+                    <span class="stat-badge">50 Villages</span>
+                  </div>
+                  <p>ELU &amp; PLU urban planning survey mapping for Nagpur Municipal Corporation.</p>
+                </article>
+                <article class="stat-card">
+                  <div class="stat-card-top">
+                    <h4>Pune PMC</h4>
+                    <span class="stat-badge">11 Villages</span>
+                  </div>
+                  <p>Statutory Existing &amp; Proposed Land Use mapping for Pune Municipal Corporation.</p>
+                </article>
+                <article class="stat-card">
+                  <div class="stat-card-top">
+                    <h4>Jalna District</h4>
+                    <span class="stat-badge">District-Wide</span>
+                  </div>
+                  <p>Government land mapping &amp; PAVITRA (now Bhu Drushti) transparent governance platform.</p>
+                </article>
+              </div>
+
+              <div class="award-box">
+                <div class="award-icon"><i class="bi bi-trophy-fill" aria-hidden="true"></i></div>
+                <div class="award-body">
+                  <span class="award-eyebrow"><i class="bi bi-stars" aria-hidden="true"></i> Major Achievement ·
+                    National Recognition</span>
+                  <h4>SKOCH Award — Semi-Finalist Recognition</h4>
+                  <p>Recognized for innovation in digital governance and transparent land record management across
+                    Maharashtra.</p>
+                  <div class="award-tags">
+                    <span class="award-tag"><i class="bi bi-layers" aria-hidden="true"></i> PAVITRA Platform</span>
+                    <span class="award-tag"><i class="bi bi-arrow-right-circle" aria-hidden="true"></i> Expanded as Bhu
+                      Drushti</span>
+                    <span class="award-tag"><i class="bi bi-geo-alt" aria-hidden="true"></i> Jalna District</span>
+                    <span class="award-tag"><i class="bi bi-shield-check" aria-hidden="true"></i> Transparent Land
+                      Records</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SOFTWARE PANEL -->
+            <div class="sol-panel" id="sol-software" role="tabpanel" aria-labelledby="tab-software" hidden>
+              <div class="sol-panel-head">
+                <h3>Software Solutions</h3>
+                <p>Physics-informed AI, Generative CAD, interactive ERP, and custom engineering platforms tailored to
+                  client workflows.</p>
+              </div>
+
+              <div class="service-grid">
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-cpu" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Physics-Informed AI</h4><span class="service-spec">Simulation</span>
+                    </div>
+                    <p>Physics-guided AI models for faster design validation.</p>
+                  </div>
+                </article>
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-box" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Generative CAD System</h4><span class="service-spec">DesignFoundry</span>
+                    </div>
+                    <p>Enquiry to drawings, processes &amp; BOM in minutes.</p>
+                    <a href="https://atharv-aryaman.github.io/DesignsFoundry/" target="_blank" rel="noopener noreferrer"
+                      class="service-link">
+                      Explore DesignFoundry <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </article>
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-window-stack" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Custom Engineering Platforms</h4><span class="service-spec">Web Apps</span>
+                    </div>
+                    <p>Platforms tailored to specialized engineering workflows.</p>
+                  </div>
+                </article>
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-lightning-charge" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Urja Render Farm</h4><span class="service-spec">Distributed</span>
+                    </div>
+                    <p>Custom distributed rendering platform by Aryaman.</p>
+                  </div>
+                </article>
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-bounding-box" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Batimat Sheet Metal</h4><span class="service-spec">Fabrication</span>
+                    </div>
+                    <p>Automated sheet metal development software.</p>
+                  </div>
+                </article>
+                <article class="service-card">
+                  <div class="service-icon"><i class="bi bi-kanban" aria-hidden="true"></i></div>
+                  <div class="service-card-body">
+                    <div class="service-card-top">
+                      <h4>Interactive ERP System</h4><span class="service-spec">SME Mfg.</span>
+                    </div>
+                    <p>Modern replacement for legacy ERP in SMEs.</p>
+                  </div>
+                </article>
+              </div>
             </div>
           </div>
         </div>
-      </div>
     </section>
 
     <!-- CTA BAND -->
-    <section>
+    <!-- <section class="cta-band">
       <div class="wrap">
         <div class="cta-band-card">
           <div class="cta-band-copy">
@@ -597,7 +701,7 @@
           </a>
         </div>
       </div>
-    </section>
+    </section> -->
 
     <!-- ABOUT -->
     <section id="about">
@@ -608,24 +712,39 @@
         </div>
 
         <div class="about-panel">
-          <p class="about-text">
-            For over two decades, Aryaman Technologies has worked at the intersection of engineering and software
-            development. What began with deep engineering expertise has evolved into technology consulting, custom
-            solutions, and software products serving diverse industrial and government needs.
-          </p>
+          <div class="about-grid">
+            <div class="about-copy">
+              <span class="about-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Karvenagar, Pune · India</span>
+              <h3>Engineering Precision Meets Software Velocity</h3>
+              <p class="about-text">
+                Aryaman Technologies bridges domain engineering with custom software—delivering code-compliant design
+                automation, GIS platforms, and digital transformation for industrial and government leaders.
+              </p>
+              <div class="about-pills">
+                <span class="about-pill">Mechanical</span>
+                <span class="about-pill">Civil</span>
+                <span class="about-pill">GIS</span>
+                <span class="about-pill">Software</span>
+              </div>
+            </div>
 
-          <div class="num-tiles">
-            <div class="num-tile">
-              <div class="big" data-count="20">20+</div>
-              <div class="lbl">Years of Experience</div>
-            </div>
-            <div class="num-tile">
-              <div class="big" data-count="100">100+</div>
-              <div class="lbl">Companies Served</div>
-            </div>
-            <div class="num-tile">
-              <div class="big" data-count="15">15+</div>
-              <div class="lbl">Expert Team Members</div>
+            <div class="num-tiles">
+              <div class="num-tile">
+                <div class="big" data-count="20">20+</div>
+                <div class="lbl">Years of Experience</div>
+              </div>
+              <div class="num-tile">
+                <div class="big" data-count="100">100+</div>
+                <div class="lbl">Companies Served</div>
+              </div>
+              <div class="num-tile">
+                <div class="big" data-count="15">15+</div>
+                <div class="lbl">Expert Team Members</div>
+              </div>
+              <div class="num-tile">
+                <div class="big" data-count="900">900+</div>
+                <div class="lbl">Villages Mapped (GIS)</div>
+              </div>
             </div>
           </div>
         </div>
@@ -639,10 +758,7 @@
           <span class="sec-eyebrow">Why Aryaman Technologies</span>
           <h2 class="sec-title">The Aryaman Advantage</h2>
           <p class="sec-sub">
-            At Aryaman Technologies, we are committed to transforming how industries approach design and manufacturing.
-            Our Generative CAD system automates and streamlines workflows, reducing time to market and enhancing quality
-            — making your design processes faster, more accurate, and more scalable, empowering your team to focus on
-            creativity and excellence.
+            Code-compliant engineering, automated CAD workflows, and government-scale delivery under one roof.
           </p>
         </div>
 
@@ -651,32 +767,28 @@
             <div class="why-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
             <div>
               <h4>Code-Compliant Design</h4>
-              <p>All software adheres to IS, API and ASME codes — ensuring designs meet regulatory and safety standards
-                without compromise.</p>
+              <p>Adheres strictly to IS, API, and ASME regulatory and safety standards.</p>
             </div>
           </div>
           <div class="why-card">
             <div class="why-icon"><i class="bi bi-cpu" aria-hidden="true"></i></div>
             <div>
-              <h4>Generative CAD – Enquiry to Manufacturing Details</h4>
-              <p>Our Generative CAD system turns a customer enquiry into drawings, manufacturing processes, and BOM in
-                minutes.</p>
+              <h4>Enquiry to Manufacturing</h4>
+              <p>Generative CAD turns enquiries into drawings, processes &amp; BOM in minutes.</p>
             </div>
           </div>
           <div class="why-card">
             <div class="why-icon"><i class="bi bi-diagram-3" aria-hidden="true"></i></div>
             <div>
               <h4>Multi-Domain Integration</h4>
-              <p>Rare combination of Mechanical, Civil, Software, and GIS expertise under one roof enabling holistic,
-                end-to-end project delivery.</p>
+              <p>Mechanical, Civil, GIS, and Software expertise united for end-to-end delivery.</p>
             </div>
           </div>
           <div class="why-card">
             <div class="why-icon"><i class="bi bi-globe2" aria-hidden="true"></i></div>
             <div>
               <h4>Government-Scale Experience</h4>
-              <p>Proven track record covering 900+ villages with large government GIS projects and award-recognized
-                digital governance platforms.</p>
+              <p>900+ villages mapped with SKOCH-recognized digital governance platforms.</p>
             </div>
           </div>
         </div>
@@ -747,117 +859,63 @@
             bodies.</p>
         </div>
 
-        <div class="faq-list">
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
+        <div class="faq-console">
+          <div class="faq-nav" role="tablist" aria-label="FAQ Questions">
+            <button type="button" class="faq-nav-btn active" role="tab" aria-selected="true" data-faq="0">
               <span>What does Aryaman Technologies do?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
             </button>
-            <div class="faq-a" hidden>
-              <p>Aryaman Technologies, based in Pune, delivers integrated engineering and technology solutions across
-                Mechanical, Civil, Software, and GIS domains. We build code-compliant design software, Generative CAD
-                systems, and custom engineering platforms, and we provide detail engineering consultancy and GIS land
-                mapping services.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
+            <button type="button" class="faq-nav-btn" role="tab" aria-selected="false" data-faq="1">
               <span>Where is Aryaman Technologies located?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
             </button>
-            <div class="faq-a" hidden>
-              <p>Aryaman Technologies Private Limited is based in Karvenagar, Pune, Maharashtra, India (S. No. 44, Plot
-                No. 22, Navsahyadri Society, Near Tal Hospital, Pune 411052). Office hours are Monday to Friday, 8:00 AM
-                to 5:00 PM. You can call +91 20 2546 2557 or email mail@aryamantechnologies.com.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
+            <button type="button" class="faq-nav-btn" role="tab" aria-selected="false" data-faq="2">
               <span>Which engineering design software tools does Aryaman offer?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
             </button>
-            <div class="faq-a" hidden>
-              <p>Aryaman offers 19+ purpose-built, code-compliant design tools. They include storage tank design (API
-                650), pressure vessel design, screw conveyor design, axial fan design, damper design, bag filter design,
-                paint booth design, scrubber design, part sorting systems, and a DIN file generator for metal part
-                cutting, plus culvert design for civil engineering.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
+            <button type="button" class="faq-nav-btn" role="tab" aria-selected="false" data-faq="3">
               <span>Which engineering standards do your design tools follow?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
             </button>
-            <div class="faq-a" hidden>
-              <p>Our design software adheres to IS, API, and ASME codes. For example, our storage tank software is API
-                650 compliant, our pressure vessel tool is based on ASME / IS codes, and our culvert design systems
-                follow IS code. The tools generate full calculation reports and drawings.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
-              <span>What does your Generative CAD system deliver?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+            <button type="button" class="faq-nav-btn" role="tab" aria-selected="false" data-faq="4">
+              <span>How does DesignFoundry automate engineering design?</span>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
             </button>
-            <div class="faq-a" hidden>
-              <p>Our Generative CAD system automates and streamlines design workflows. It takes a customer enquiry
-                through to manufacturing details — drawings, manufacturing processes, and BOM — in minutes.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
-              <span>What is Engineering Copilot?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
-            </button>
-            <div class="faq-a" hidden>
-              <p>Engineering Copilot reads and analyses your existing CAD parts, assemblies, and data, establishes the
-                design logic and relations between them, and shows them on screen for engineers to review or select as
-                inputs. Engineers can also interact in plain language. When an input changes, the software verifies the
-                logic, redesigns the affected parts and assemblies, and either creates new ones or updates the existing
-                ones. It runs on your own CAD platform and performs FEA or CFD type analysis where the design needs
-                validation.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
+            <button type="button" class="faq-nav-btn" role="tab" aria-selected="false" data-faq="5">
               <span>What is Aryaman's interactive ERP system?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
             </button>
-            <div class="faq-a" hidden>
-              <p>Aryaman's interactive ERP system is a replacement for traditional ERP, built for small and medium-scale
-                industries.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
+            <button type="button" class="faq-nav-btn" role="tab" aria-selected="false" data-faq="6">
               <span>What GIS and land mapping projects have you completed?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
             </button>
-            <div class="faq-a" hidden>
-              <p>We have mapped more than 900 villages across Maharashtra, including 850 villages for PMRDA, 50 villages
-                for Nagpur Municipal Corporation, 11 villages for Pune Municipal Corporation, and government land
-                mapping for Jalna District. Our PAVITRA platform, now Bhu Drushti, was a SKOCH Award semi-finalist.</p>
-            </div>
+            <button type="button" class="faq-nav-btn" role="tab" aria-selected="false" data-faq="7">
+              <span>Can you build custom software for our workflow?</span>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            </button>
           </div>
 
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
-              <span>Can you build custom software for our workflow?</span>
-              <i class="bi bi-plus-lg" aria-hidden="true"></i>
-            </button>
-            <div class="faq-a" hidden>
-              <p>Yes. We develop custom engineering platforms and web applications tailored to client workflows, such as
-                the Urja Render Farm and Batimat Sheet Metal Development. Contact us to discuss your requirements.</p>
+          <div class="faq-stage" role="tabpanel" aria-live="polite">
+            <span class="faq-stage-eyebrow"><i class="bi bi-chat-square-quote" aria-hidden="true"></i> Answer</span>
+            <h3 id="faqStageTitle">What does Aryaman Technologies do?</h3>
+            <p id="faqStageBody">
+              Aryaman Technologies, based in Pune, delivers integrated engineering and technology solutions across
+              Mechanical, Civil, Software, and GIS domains. We build code-compliant design software, Generative CAD
+              systems, and custom engineering platforms, and we provide detail engineering consultancy and GIS land
+              mapping services.
+            </p>
+            <div class="faq-stage-badge" id="faqStageBadge" hidden>
+              <i class="bi bi-trophy-fill" aria-hidden="true"></i>
+              <span id="faqStageBadgeText"></span>
+            </div>
+            <div class="faq-stage-foot">
+              <span>Need project-specific details?</span>
+              <a href="#contact" class="service-link">Ask Our Team <i class="bi bi-arrow-right"
+                  aria-hidden="true"></i></a>
             </div>
           </div>
         </div>
+
       </div>
     </section>
 
@@ -872,39 +930,42 @@
         </div>
 
         <div class="contact-grid">
-          <div class="contact-cards">
-            <div class="c-card full">
-              <div class="c-card-head">
-                <i class="bi bi-geo-alt" aria-hidden="true"></i>
-                <h4>Visit Us</h4>
-              </div>
-              <p>S. No. 44, Plot No. 22, Navsahyadri Society, Near Tal Hospital, Karvenagar, Pune – 411052, Maharashtra,
-                India</p>
+          <div class="contact-info-card">
+            <div class="contact-info-head">
+              <h3>Pune Headquarters</h3>
+              <p>Reach our engineering and software team directly.</p>
             </div>
 
-            <div class="c-card">
-              <div class="c-card-head">
-                <i class="bi bi-telephone" aria-hidden="true"></i>
-                <h4>Call Us</h4>
+            <div class="contact-cards">
+              <div class="c-card">
+                <div class="c-card-head">
+                  <span class="c-icon"><i class="bi bi-geo-alt" aria-hidden="true"></i></span>
+                  <h4>Visit Us</h4>
+                </div>
+                <p>S. No. 44, Plot No. 22, Navsahyadri Society, Near Tal Hospital, Karvenagar, Pune – 411052,
+                  Maharashtra, India</p>
               </div>
-              <a href="tel:+912025462557">+91 20 2546 2557</a>
-            </div>
 
-            <div class="c-card">
-              <div class="c-card-head">
-                <i class="bi bi-clock" aria-hidden="true"></i>
-                <h4>Office Hours</h4>
+              <div class="c-card">
+                <div class="c-card-head">
+                  <span class="c-icon"><i class="bi bi-clock" aria-hidden="true"></i></span>
+                  <h4>Office Hours</h4>
+                </div>
+                <p><strong>Mon – Fri</strong><br />8:00 AM – 5:00 PM IST</p>
               </div>
-              <p>Mon – Fri<br />8:00 AM – 5:00 PM IST</p>
-            </div>
 
-            <div class="c-card full">
-              <div class="c-card-head">
-                <i class="bi bi-envelope" aria-hidden="true"></i>
-                <h4>Email Us</h4>
+              <div class="c-card full">
+                <div class="c-card-head">
+                  <span class="c-icon"><i class="bi bi-envelope" aria-hidden="true"></i></span>
+                  <h4>Email Us</h4>
+                </div>
+                <div class="c-email-list">
+                  <a href="mailto:mail@aryamantechnologies.com"><i class="bi bi-arrow-right-short"
+                      aria-hidden="true"></i> mail@aryamantechnologies.com</a>
+                  <a href="mailto:dhananjay@aryamantechnologies.com"><i class="bi bi-arrow-right-short"
+                      aria-hidden="true"></i> dhananjay@aryamantechnologies.com</a>
+                </div>
               </div>
-              <a href="mailto:mail@aryamantechnologies.com">mail@aryamantechnologies.com</a>
-              <a href="mailto:dhananjay@aryamantechnologies.com">dhananjay@aryamantechnologies.com</a>
             </div>
           </div>
 
@@ -914,18 +975,18 @@
 
             <div class="form-row">
               <div class="form-group">
-                <label for="inqName">Your Name *</label>
+                <label for="inqName">Your Name <span class="req" aria-hidden="true">*</span></label>
                 <input type="text" id="inqName" name="name" placeholder="e.g. Rajesh Kulkarni" required />
               </div>
               <div class="form-group">
-                <label for="inqEmail">Work Email *</label>
+                <label for="inqEmail">Work Email <span class="req" aria-hidden="true">*</span></label>
                 <input type="email" id="inqEmail" name="email" placeholder="you@company.com" required />
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
-                <label for="inqDomain">Domain *</label>
+                <label for="inqDomain">Domain <span class="req" aria-hidden="true">*</span></label>
                 <select id="inqDomain" name="domain" required>
                   <option value="">Select a domain…</option>
                   <option value="Mechanical Design Software">Mechanical Design Software</option>
@@ -942,7 +1003,7 @@
             </div>
 
             <div class="form-group">
-              <label for="inqMessage">Project Details *</label>
+              <label for="inqMessage">Project Details <span class="req" aria-hidden="true">*</span></label>
               <textarea id="inqMessage" name="message" rows="3"
                 placeholder="Tell us about your equipment, CAD platform, GIS project, or software needs…"
                 required></textarea>
@@ -952,9 +1013,9 @@
               <button type="submit" class="btn btn-primary">
                 <i class="bi bi-envelope-paper" aria-hidden="true"></i> Send Enquiry
               </button>
-              <a class="btn btn-ghost" href="tel:+912025462557">
+              <!-- <a class="btn btn-ghost" href="tel:+912025462557">
                 <i class="bi bi-telephone" aria-hidden="true"></i> Call Now
-              </a>
+              </a> -->
             </div>
 
             <div class="form-status" id="inquiryStatus" hidden role="status" aria-live="polite"></div>
@@ -964,6 +1025,7 @@
     </section>
   </main>
 
+  <!-- FOOTER -->
   <!-- FOOTER -->
   <footer class="site-footer">
     <div class="foot">
@@ -976,31 +1038,51 @@
               class="app-logo dark-logo" />
           </span>
         </a>
+        <div class="foot-logo">
+          <span class="foot-dot" aria-hidden="true"></span>
+          <span>
+            <a href="https://www.aryamantechnologies.com" target="_blank" rel="noopener noreferrer" class="foot-link">
+              Aryaman Technologies Private Limited
+            </a> &copy; <span id="yr">2026</span>
+          </span>
+        </div>
         <p class="foot-legal">
-          &copy; <span id="yr">2026</span>
-          <a class="foot-link" href="https://www.aryamantechnologies.com">Aryaman Technologies Private Limited</a>
-          &middot; CIN: U74999PN2018PTC175883<br />
-          Karvenagar, Pune – 411052, Maharashtra, India
+          <span class="mono">CIN: U74999PN2018PTC175883</span>
+          <br />
+          Karvenagar, Pune &ndash; 411052, India
         </p>
       </div>
 
-      <ul class="foot-nav">
-        <li><a href="#expertise">Expertise</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#solutions">Solutions</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#why">Why Aryaman</a></li>
-        <li><a href="#faq">FAQs</a></li>
-        <li><a href="contact/">Contact</a></li>
-      </ul>
-
       <div class="foot-right">
-        <a class="foot-chip" href="mailto:mail@aryamantechnologies.com">
-          <i class="bi bi-envelope" aria-hidden="true"></i> mail@aryamantechnologies.com
-        </a>
-        <a class="foot-chip" href="tel:+912025462557">
-          <i class="bi bi-telephone" aria-hidden="true"></i> +91 20 2546 2557
-        </a>
+        <div class="foot-box">
+          <a href="mailto:mail@aryamantechnologies.com" class="foot-contact-item">
+            <i class="bi bi-envelope" aria-hidden="true"></i> mail@aryamantechnologies.com
+          </a>
+        </div>
+        <div class="foot-box">
+          <div class="foot-socials" aria-label="Social Media Links">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+              class="foot-social-btn linkedin" aria-label="LinkedIn" title="LinkedIn">
+              <i class="bi bi-linkedin" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="foot-social-btn youtube"
+              aria-label="YouTube" title="YouTube">
+              <i class="bi bi-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+              class="foot-social-btn instagram" aria-label="Instagram" title="Instagram">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+              class="foot-social-btn facebook" aria-label="Facebook" title="Facebook">
+              <i class="bi bi-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="foot-social-btn twitter"
+              aria-label="Twitter" title="Twitter / X">
+              <i class="bi bi-twitter-x" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </footer>

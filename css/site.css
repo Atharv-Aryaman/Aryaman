@@ -158,7 +158,7 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding-top: var(--section-pad-top);
+  /* padding-top: var(--section-pad-top); */
   padding-bottom: var(--section-pad-bottom);
   scroll-margin-top: var(--section-scroll-margin);
 }
@@ -167,7 +167,7 @@ section {
 .sec-head {
   text-align: center;
   max-width: 720px;
-  margin: 0 auto var(--space-2xl);
+  margin: 0 auto var(--space-xl);
 }
 
 .sec-eyebrow {

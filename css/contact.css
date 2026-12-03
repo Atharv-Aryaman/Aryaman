@@ -6,13 +6,36 @@
   display: grid;
   grid-template-columns: 1fr 1.15fr;
   gap: var(--space-xl);
-  align-items: start;
+  align-items: stretch;
 }
 
 .contact-cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-md);
+  align-content: start;
+}
+
+.contact-info-card {
+  padding: clamp(22px, 3vw, 32px);
+  border-radius: var(--radius-2xl);
+  background: var(--surface-stage);
+  border: var(--glass-border);
+  box-shadow: var(--shadow-glass);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.contact-info-head h3 {
+  font-size: var(--font-xl);
+  font-weight: var(--fw-bold);
+  margin-bottom: 6px;
+}
+
+.contact-info-head p {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
 }
 
 .c-card {
@@ -22,7 +45,15 @@
   border: var(--glass-border);
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 10px;
+  transition:
+    transform var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.c-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary-accent);
 }
 
 .c-card.full {
@@ -33,33 +64,83 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 4px;
 }
 
-.c-card-head i {
+.c-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-lg);
+  background: var(--accent-soft-bg);
+  border: 1px solid var(--accent-soft-border);
   color: var(--primary-accent);
-  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  flex-shrink: 0;
 }
 
 .c-card h4 {
-  font-size: var(--font-sm);
+  font-size: var(--font-base);
   font-weight: var(--fw-semibold);
+  color: var(--text-head);
 }
 
-.c-card p,
-.c-card a {
-  font-size: var(--font-xs);
+.c-card p {
+  font-size: var(--font-sm);
   color: var(--text-secondary);
-  line-height: 1.55;
-  word-break: break-word;
+  line-height: 1.6;
+  padding: 12px 14px;
+  border-radius: var(--radius-lg);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
+  flex: 1;
 }
 
-.c-card a:hover {
+.c-card p strong {
+  color: var(--text-head);
+}
+
+.c-email-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.c-email-list a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: var(--radius-lg);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
+  font-size: var(--font-sm);
+  font-weight: var(--fw-medium);
+  color: var(--text-primary);
+  word-break: break-word;
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.c-email-list a i {
+  color: var(--primary-accent);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.c-email-list a:hover {
+  border-color: var(--primary-accent);
+  background: var(--accent-soft-bg);
   color: var(--primary-accent);
 }
 
 /* Interactive Inquiry Form Card */
 .contact-form-card {
+  display: flex;
+  flex-direction: column;
+
   padding: clamp(22px, 3vw, 32px);
   border-radius: var(--radius-2xl);
   background: var(--surface-stage);
@@ -93,9 +174,15 @@
 }
 
 .form-group label {
-  font-size: var(--font-xs);
+  font-size: var(--font-sm);
   font-weight: var(--fw-semibold);
   color: var(--text-head);
+}
+
+.form-group label .req {
+  color: var(--danger-color);
+  font-weight: var(--fw-bold);
+  font-size: var(--font-md);
 }
 
 .form-group input,
@@ -109,7 +196,9 @@
   color: var(--text-primary);
   font-family: var(--font-family);
   font-size: var(--font-sm);
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .form-group input:focus,
@@ -118,6 +207,11 @@
   outline: none;
   border-color: var(--primary-accent);
   box-shadow: 0 0 0 3px rgba(242, 106, 10, 0.18);
+}
+
+.form-group select option {
+  background: var(--card-bg);
+  color: var(--text-muted);
 }
 
 .form-status {
@@ -145,13 +239,18 @@
   flex-wrap: wrap;
   gap: 12px;
   margin-top: var(--space-sm);
+  margin-top: auto;
 }
 
 @media (max-width: 920px) {
-  .contact-grid { grid-template-columns: 1fr; }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 560px) {
   .contact-cards,
-  .form-row { grid-template-columns: 1fr; }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
 }
