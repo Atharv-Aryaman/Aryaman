@@ -31,24 +31,38 @@
    ========================================================== */
 
 .hero-title {
+  width: 100%;
+  max-width: 680px;
   font-size: clamp(2.1rem, 4.4vw, 3.8rem);
-  font-weight: var(--fw-bold);
+  font-weight: var(--fw-semibold);
   line-height: 1.12;
   letter-spacing: -0.025em;
   margin-bottom: 18px;
+  text-align: left;
+}
+
+.hero-sub {
+  width: 100%;
+  max-width: 640px;
+  font-size: clamp(1rem, 1.35vw, 1.18rem);
+  color: var(--text-secondary);
+  margin: 0 0 28px;
+  /* line-height: 1.7; */
+  /* text-align: justify; */
+  text-align-last: left;
 }
 
 .hero-accent {
   color: var(--primary-accent);
 }
 
-.hero-sub {
+/* .hero-sub {
   font-size: clamp(1rem, 1.35vw, 1.18rem);
   color: var(--text-secondary);
   max-width: 680px;
   margin: 0 0 28px;
   line-height: 1.7;
-}
+} */
 
 .hero-actions {
   display: flex;

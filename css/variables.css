@@ -166,7 +166,7 @@
   --nav-link-hover-border: rgba(255, 255, 255, 0.16);
 
   /* Hero Background Slider (Higher Visibility) */
-  --hero-bg-opacity: 0.88;
+  --hero-bg-opacity: 0.48;
   --hero-scrim: radial-gradient(
     ellipse at center,
     rgba(6, 15, 38, 0.72) 0%,
