@@ -376,3 +376,22 @@ body.inquiry-modal-open {
     animation: none;
   }
 }
+
+/* WhatsApp Enquiry Button */
+#inquiryForm .btn-whatsapp {
+  background: #128c7e;
+  color: #ffffff;
+  border: 1px solid #128c7e;
+  box-shadow: 0 4px 16px rgba(18, 140, 126, 0.25);
+}
+
+#inquiryForm .btn-whatsapp:hover {
+  background: #075e54;
+  border-color: #075e54;
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(18, 140, 126, 0.35);
+}
+
+#inquiryForm .btn-whatsapp i {
+  font-size: 1.1em;
+}

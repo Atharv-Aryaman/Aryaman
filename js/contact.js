@@ -9,6 +9,8 @@
     var dialog = modal ? modal.querySelector(".inquiry-modal-dialog") : null;
     var form = document.getElementById("inquiryForm");
     var statusEl = document.getElementById("inquiryStatus");
+    var whatsappBtn = document.getElementById("inquiryWhatsApp");
+var whatsappNumber = "919573123456"; // Replace with your WhatsApp number in international format
 
     if (!modal || !dialog || !form || !statusEl) return;
 
@@ -99,6 +101,39 @@
       statusEl.textContent = message;
       statusEl.removeAttribute("hidden");
     }
+
+    if (whatsappBtn) {
+  whatsappBtn.addEventListener("click", function () {
+    var name = (document.getElementById("inqName").value || "").trim();
+    var email = (document.getElementById("inqEmail").value || "").trim();
+    var domain = (document.getElementById("inqDomain").value || "").trim();
+    var company = (document.getElementById("inqCompany").value || "").trim();
+    var message = (document.getElementById("inqMessage").value || "").trim();
+
+    var lines = [
+      "*Engineering Enquiry — Aryaman Technologies*",
+      "",
+      "Hello, I would like to enquire about your engineering and technology solutions."
+    ];
+
+    if (name) lines.push("*Name:* " + name);
+    if (email) lines.push("*Email:* " + email);
+    if (company) lines.push("*Company:* " + company);
+    if (domain) lines.push("*Domain:* " + domain);
+
+    if (message) {
+      lines.push("", "*Project Details:*", message);
+    }
+
+    var whatsappUrl =
+      "https://wa.me/" +
+      whatsappNumber +
+      "?text=" +
+      encodeURIComponent(lines.join("\n"));
+
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+  });
+}
 
     form.addEventListener("submit", function (event) {
       event.preventDefault();
