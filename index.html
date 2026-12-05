@@ -64,15 +64,15 @@
         <ul>
           <li><a href="#expertise">Expertise</a></li>
           <li><a href="#products">Products</a></li>
-          <li><a href="#solutions">Solutions</a></li>
+          <!-- <li><a href="#solutions">Solutions</a></li> -->
           <li><a href="#about">About</a></li>
-          <li><a href="#why">Why Aryaman</a></li>
-          <li><a href="#faq">FAQs</a></li>
+          <!-- <li><a href="#why">Why Aryaman</a></li>
+          <li><a href="#faq">FAQs</a></li> -->
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <a href="#contact" class="btn btn-primary nav-btn-contact">Get in Touch</a>
+        <a href="#" data-open-inquiry-modal class="btn btn-primary nav-btn-contact">Get in Touch</a>
 
         <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle dark/light theme"
           title="Toggle dark/light theme">
@@ -110,10 +110,10 @@
         <li><a href="#products">Products <i class="bi bi-chevron-right"></i></a></li>
         <li><a href="#solutions">Solutions <i class="bi bi-chevron-right"></i></a></li>
         <li><a href="#about">About <i class="bi bi-chevron-right"></i></a></li>
-        <li><a href="#why">Why Aryaman <i class="bi bi-chevron-right"></i></a></li>
-        <li><a href="#faq">FAQs <i class="bi bi-chevron-right"></i></a></li>
+        <!-- <li><a href="#why">Why Aryaman <i class="bi bi-chevron-right"></i></a></li> -->
+        <!-- <li><a href="#faq">FAQs <i class="bi bi-chevron-right"></i></a></li> -->
 
-        <li><a href="#contact" class="mobile-drawer-cta">Get in Touch</a></li>
+        <a href="#" data-open-inquiry-modal class="mobile-drawer-cta">Get in Touch</a>
       </ul>
     </div>
   </header>
@@ -161,10 +161,10 @@
             <i class="bi bi-grid-3x3-gap" aria-hidden="true"></i>
             Explore Solutions
           </a>
-          <a href="#contact" class="btn btn-ghost">
-            <i class="bi bi-chat-dots" aria-hidden="true"></i>
-            Start a Conversation
-          </a>
+         <a href="#" data-open-inquiry-modal class="btn btn-ghost">
+  <i class="bi bi-chat-dots" aria-hidden="true"></i>
+  Start a Conversation
+</a>
         </div>
 
 
@@ -317,7 +317,7 @@
     </section>
 
     <!-- SOLUTIONS -->
-    <section id="solutions">
+    <!-- <section id="solutions">
       <div class="wrap">
         <div class="sec-head">
           <span class="sec-eyebrow">What We Deliver</span>
@@ -327,7 +327,7 @@
         </div>
 
         <div class="sol-stage">
-          <!-- LEFT RAIL -->
+          
           <div class="sol-tabs" role="tablist" aria-label="Solution Domains">
             <button type="button" class="sol-tab-btn active" id="tab-mechanical" data-tab="mechanical" role="tab"
               aria-selected="true" aria-controls="sol-mechanical">
@@ -351,9 +351,9 @@
             </button>
           </div>
 
-          <!-- RIGHT PANELS -->
+       
           <div class="sol-panels">
-            <!-- MECHANICAL -->
+         
             <div class="sol-panel" id="sol-mechanical" role="tabpanel" aria-labelledby="tab-mechanical">
               <div class="sol-panel-head">
                 <h3>Mechanical Solutions</h3>
@@ -510,7 +510,7 @@
               </div>
             </div>
 
-            <!-- CIVIL -->
+          
             <div class="sol-panel" id="sol-civil" role="tabpanel" aria-labelledby="tab-civil" hidden>
               <div class="sol-panel-head">
                 <h3>Civil Solutions</h3>
@@ -556,7 +556,7 @@
               </div>
             </div>
 
-            <!-- GIS PANEL -->
+            
             <div class="sol-panel" id="sol-gis" role="tabpanel" aria-labelledby="tab-gis" hidden>
               <div class="sol-panel-head">
                 <h3>GIS Solutions</h3>
@@ -615,7 +615,7 @@
               </div>
             </div>
 
-            <!-- SOFTWARE PANEL -->
+          
             <div class="sol-panel" id="sol-software" role="tabpanel" aria-labelledby="tab-software" hidden>
               <div class="sol-panel-head">
                 <h3>Software Solutions</h3>
@@ -686,7 +686,7 @@
             </div>
           </div>
         </div>
-    </section>
+    </section> -->
 
     <!-- CTA BAND -->
     <!-- <section class="cta-band">
@@ -752,7 +752,7 @@
     </section>
 
     <!-- WHY ARYAMAN -->
-    <section id="why">
+    <!-- <section id="why">
       <div class="wrap">
         <div class="sec-head">
           <span class="sec-eyebrow">Why Aryaman Technologies</span>
@@ -847,10 +847,10 @@
           </div>
         </div>
       </div>
-    </section>
+    </section> -->
 
     <!-- FAQ -->
-    <section id="faq">
+    <!-- <section id="faq">
       <div class="wrap">
         <div class="sec-head">
           <span class="sec-eyebrow">FAQs</span>
@@ -917,115 +917,88 @@
         </div>
 
       </div>
-    </section>
+    </section> -->
 
     <!-- CONTACT -->
-    <section id="contact">
-      <div class="wrap">
-        <div class="sec-head">
-          <span class="sec-eyebrow">Get in Touch</span>
-          <h2 class="sec-title">Start a Conversation</h2>
-          <p class="sec-sub">Whether you need engineering design software, consultancy for a plant project, GIS mapping
-            services, or a custom technology platform — our expert team is ready to assist.</p>
+    <!-- Replace the existing homepage Contact section with this modal -->
+<div class="inquiry-modal" id="inquiryModal" aria-hidden="true">
+  <div class="inquiry-modal-backdrop" data-close-inquiry-modal></div>
+
+  <div
+    class="inquiry-modal-dialog"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="inquiryModalTitle"
+    tabindex="-1"
+  >
+    <button
+      type="button"
+      class="inquiry-modal-close"
+      data-close-inquiry-modal
+      aria-label="Close enquiry form"
+    >
+      <i class="bi bi-x-lg" aria-hidden="true"></i>
+    </button>
+
+    <form class="contact-form-card" id="inquiryForm" novalidate>
+      <h3 id="inquiryModalTitle">Send an Engineering Enquiry</h3>
+      <p>Select your domain and tell us about your requirements.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="inqName">Your Name <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="inqName" name="name" placeholder="e.g. Rajesh Kulkarni" required />
         </div>
 
-        <div class="contact-grid">
-          <div class="contact-info-card">
-            <div class="contact-info-head">
-              <h3>Pune Headquarters</h3>
-              <p>Reach our engineering and software team directly.</p>
-            </div>
-
-            <div class="contact-cards">
-              <div class="c-card">
-                <div class="c-card-head">
-                  <span class="c-icon"><i class="bi bi-geo-alt" aria-hidden="true"></i></span>
-                  <h4>Visit Us</h4>
-                </div>
-                <p>S. No. 44, Plot No. 22, Navsahyadri Society, Near Tal Hospital, Karvenagar, Pune – 411052,
-                  Maharashtra, India</p>
-              </div>
-
-              <div class="c-card">
-                <div class="c-card-head">
-                  <span class="c-icon"><i class="bi bi-clock" aria-hidden="true"></i></span>
-                  <h4>Office Hours</h4>
-                </div>
-                <p><strong>Mon – Fri</strong><br />8:00 AM – 5:00 PM IST</p>
-              </div>
-
-              <div class="c-card full">
-                <div class="c-card-head">
-                  <span class="c-icon"><i class="bi bi-envelope" aria-hidden="true"></i></span>
-                  <h4>Email Us</h4>
-                </div>
-                <div class="c-email-list">
-                  <a href="mailto:mail@aryamantechnologies.com"><i class="bi bi-arrow-right-short"
-                      aria-hidden="true"></i> mail@aryamantechnologies.com</a>
-                  <a href="mailto:dhananjay@aryamantechnologies.com"><i class="bi bi-arrow-right-short"
-                      aria-hidden="true"></i> dhananjay@aryamantechnologies.com</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <form class="contact-form-card" id="inquiryForm" novalidate>
-            <h3>Send an Engineering Enquiry</h3>
-            <p>Select your domain and tell us about your requirements.</p>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="inqName">Your Name <span class="req" aria-hidden="true">*</span></label>
-                <input type="text" id="inqName" name="name" placeholder="e.g. Rajesh Kulkarni" required />
-              </div>
-              <div class="form-group">
-                <label for="inqEmail">Work Email <span class="req" aria-hidden="true">*</span></label>
-                <input type="email" id="inqEmail" name="email" placeholder="you@company.com" required />
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="inqDomain">Domain <span class="req" aria-hidden="true">*</span></label>
-                <select id="inqDomain" name="domain" required>
-                  <option value="">Select a domain…</option>
-                  <option value="Mechanical Design Software">Mechanical Design Software</option>
-                  <option value="Civil Engineering / Culvert Design">Civil Engineering / Culvert Design</option>
-                  <option value="GIS &amp; Land Mapping">GIS &amp; Land Mapping</option>
-                  <option value="Generative CAD / DesignFoundry">Generative CAD / DesignFoundry</option>
-                  <option value="Interactive ERP / Custom Software">Interactive ERP / Custom Software</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="inqCompany">Company / Organization</label>
-                <input type="text" id="inqCompany" name="company" placeholder="Optional" />
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="inqMessage">Project Details <span class="req" aria-hidden="true">*</span></label>
-              <textarea id="inqMessage" name="message" rows="3"
-                placeholder="Tell us about your equipment, CAD platform, GIS project, or software needs…"
-                required></textarea>
-            </div>
-
-            <div class="form-actions">
-              <button type="submit" class="btn btn-primary">
-                <i class="bi bi-envelope-paper" aria-hidden="true"></i> Send Enquiry
-              </button>
-              <!-- <a class="btn btn-ghost" href="tel:+912025462557">
-                <i class="bi bi-telephone" aria-hidden="true"></i> Call Now
-              </a> -->
-            </div>
-
-            <div class="form-status" id="inquiryStatus" hidden role="status" aria-live="polite"></div>
-          </form>
+        <div class="form-group">
+          <label for="inqEmail">Work Email <span class="req" aria-hidden="true">*</span></label>
+          <input type="email" id="inqEmail" name="email" placeholder="you@company.com" required />
         </div>
       </div>
-    </section>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="inqDomain">Domain <span class="req" aria-hidden="true">*</span></label>
+          <select id="inqDomain" name="domain" required>
+            <option value="">Select a domain…</option>
+            <option value="Mechanical Design Software">Mechanical Design Software</option>
+            <option value="Civil Engineering / Culvert Design">Civil Engineering / Culvert Design</option>
+            <option value="GIS &amp; Land Mapping">GIS &amp; Land Mapping</option>
+            <option value="Generative CAD / DesignFoundry">Generative CAD / DesignFoundry</option>
+            <option value="Interactive ERP / Custom Software">Interactive ERP / Custom Software</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="inqCompany">Company / Organization</label>
+          <input type="text" id="inqCompany" name="company" placeholder="Optional" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="inqMessage">Project Details <span class="req" aria-hidden="true">*</span></label>
+        <textarea
+          id="inqMessage"
+          name="message"
+          rows="3"
+          placeholder="Tell us about your equipment, CAD platform, GIS project, or software needs…"
+          required
+        ></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">
+          <i class="bi bi-envelope-paper" aria-hidden="true"></i>
+          Send Enquiry
+        </button>
+      </div>
+
+      <div class="form-status" id="inquiryStatus" hidden role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
   </main>
 
-  <!-- FOOTER -->
   <!-- FOOTER -->
   <footer class="site-footer">
     <div class="foot">
@@ -1057,6 +1030,9 @@
         <div class="foot-box">
           <a href="mailto:mail@aryamantechnologies.com" class="foot-contact-item">
             <i class="bi bi-envelope" aria-hidden="true"></i> mail@aryamantechnologies.com
+          </a>
+          <a href="mailto:dhananjay@aryamantechnologies.com" class="foot-contact-item">
+            <i class="bi bi-envelope" aria-hidden="true"></i> dhananjay@aryamantechnologies.com
           </a>
         </div>
         <div class="foot-box">

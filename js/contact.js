@@ -1,22 +1,107 @@
 /**
- * Aryaman Technologies — Contact Inquiry Form Handler
+ * Aryaman Technologies — Engineering Enquiry Modal
  */
 (function (window, document) {
   "use strict";
 
   document.addEventListener("DOMContentLoaded", function () {
+    var modal = document.getElementById("inquiryModal");
+    var dialog = modal ? modal.querySelector(".inquiry-modal-dialog") : null;
     var form = document.getElementById("inquiryForm");
     var statusEl = document.getElementById("inquiryStatus");
-    if (!form || !statusEl) return;
 
-    function showStatus(type, msg) {
+    if (!modal || !dialog || !form || !statusEl) return;
+
+    var openButtons = document.querySelectorAll("[data-open-inquiry-modal]");
+    var closeButtons = modal.querySelectorAll("[data-close-inquiry-modal]");
+    var previousFocus = null;
+
+    function getFocusableElements() {
+      return Array.from(
+        dialog.querySelectorAll(
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        )
+      ).filter(function (element) {
+        return element.getClientRects().length > 0;
+      });
+    }
+
+    function openModal(event) {
+      if (event) event.preventDefault();
+
+      previousFocus = document.activeElement;
+
+      modal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("inquiry-modal-open");
+
+      window.requestAnimationFrame(function () {
+        var firstInput = document.getElementById("inqName");
+        if (firstInput) {
+          firstInput.focus();
+        } else {
+          dialog.focus();
+        }
+      });
+    }
+
+    function closeModal() {
+      if (modal.getAttribute("aria-hidden") === "true") return;
+
+      modal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("inquiry-modal-open");
+
+      if (previousFocus && typeof previousFocus.focus === "function") {
+        previousFocus.focus();
+      }
+    }
+
+    openButtons.forEach(function (button) {
+      button.addEventListener("click", openModal);
+    });
+
+    closeButtons.forEach(function (button) {
+      button.addEventListener("click", closeModal);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (modal.getAttribute("aria-hidden") !== "false") return;
+
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeModal();
+        return;
+      }
+
+      if (event.key !== "Tab") return;
+
+      var focusable = getFocusableElements();
+
+      if (focusable.length === 0) {
+        event.preventDefault();
+        dialog.focus();
+        return;
+      }
+
+      var first = focusable[0];
+      var last = focusable[focusable.length - 1];
+
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+
+    function showStatus(type, message) {
       statusEl.className = "form-status " + type;
-      statusEl.textContent = msg;
+      statusEl.textContent = message;
       statusEl.removeAttribute("hidden");
     }
 
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
 
       var name = (document.getElementById("inqName").value || "").trim();
       var email = (document.getElementById("inqEmail").value || "").trim();
@@ -25,7 +110,10 @@
       var message = (document.getElementById("inqMessage").value || "").trim();
 
       if (!name || !email || !domain || !message) {
-        showStatus("error", "Please fill in your name, work email, domain, and project details.");
+        showStatus(
+          "error",
+          "Please fill in your name, work email, domain, and project details."
+        );
         return;
       }
 
@@ -34,7 +122,10 @@
         return;
       }
 
-      var subject = encodeURIComponent("[" + domain + "] Website Enquiry from " + name);
+      var subject = encodeURIComponent(
+        "[" + domain + "] Website Enquiry from " + name
+      );
+
       var body = encodeURIComponent(
         "Name: " + name + "\n" +
         "Email: " + email + "\n" +
@@ -43,8 +134,16 @@
         "Project Details:\n" + message
       );
 
-      showStatus("success", "Opening your email client to send your enquiry to mail@aryamantechnologies.com…");
-      window.location.href = "mailto:mail@aryamantechnologies.com?subject=" + subject + "&body=" + body;
+      showStatus(
+        "success",
+        "Opening your email client to send your enquiry to mail@aryamantechnologies.com…"
+      );
+
+      window.location.href =
+        "mailto:mail@aryamantechnologies.com?subject=" +
+        subject +
+        "&body=" +
+        body;
     });
   });
 })(window, document);

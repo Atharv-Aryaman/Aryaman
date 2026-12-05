@@ -10,7 +10,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  text-align: center;
+  text-align: left;
   padding-top: var(--hero-pad-top);
   padding-bottom: var(--section-pad-bottom);
 }
@@ -18,15 +18,50 @@
 .hero-center {
   position: relative;
   z-index: 2;
-
-  max-width: 920px;
+  width: 100%;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
+  text-align: left;
 }
 
-/* Domain-Synced Background Slider */
+/* ==========================================================
+   HERO CONTENT
+   ========================================================== */
+
+.hero-title {
+  font-size: clamp(2.1rem, 4.4vw, 3.8rem);
+  font-weight: var(--fw-bold);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin-bottom: 18px;
+}
+
+.hero-accent {
+  color: var(--primary-accent);
+}
+
+.hero-sub {
+  font-size: clamp(1rem, 1.35vw, 1.18rem);
+  color: var(--text-secondary);
+  max-width: 680px;
+  margin: 0 0 28px;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+/* ==========================================================
+   DOMAIN-SYNCED BACKGROUND SLIDER
+   ========================================================== */
+
 .hero-bg-slider {
   position: absolute;
   inset: 0;
@@ -59,79 +94,9 @@
   transform: scale(1);
 }
 
-.hero-slider-controls {
-  position: absolute;
-  left: 50%;
-  bottom: clamp(20px, 3.5vh, 36px);
-  transform: translateX(-50%);
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  width: max-content;
-  max-width: calc(100% - var(--gutter) * 2);
-}
-
-.hero-active-slide-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 16px;
-  border-radius: var(--radius-pill);
-  background: var(--glass-bg);
-  border: var(--glass-border);
-  backdrop-filter: var(--glass-blur);
-  font-size: var(--font-xs);
-  font-weight: var(--fw-medium);
-  color: var(--text-head);
-  transition:
-    transform var(--transition-fast),
-    border-color var(--transition-fast);
-  cursor: pointer;
-  transition:
-    transform var(--transition-fast),
-    border-color var(--transition-fast),
-    color var(--transition-fast);
-}
-
-.hero-active-slide-pill:hover {
-  transform: translateY(-2px);
-  border-color: var(--primary-accent);
-}
-
-.hero-active-slide-pill i:first-child,
-.hero-active-slide-pill:hover i:last-child {
-  color: var(--primary-accent);
-}
-
-.hero-dots {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.hero-dot {
-  width: 9px;
-  height: 9px;
-  padding: 0;
-  border: 0;
-  border-radius: var(--radius-pill);
-  background: var(--border-strong);
-  transition:
-    width var(--transition-fast),
-    background var(--transition-fast);
-}
-
-.hero-dot:hover {
-  background: var(--text-secondary);
-}
-
-.hero-dot.is-active {
-  width: 26px;
-  background: var(--primary-accent);
-  box-shadow: 0 0 10px rgba(242, 106, 10, 0.55);
-}
+/* ==========================================================
+   HERO PILL
+   ========================================================== */
 
 .hero-pill {
   display: inline-flex;
@@ -175,29 +140,22 @@
     transform: scale(1);
     opacity: 1;
   }
+
   50% {
     transform: scale(1.3);
     opacity: 0.7;
   }
 }
 
-.hero-title {
-  font-size: clamp(2.1rem, 4.4vw, 3.8rem);
-  font-weight: var(--fw-bold);
-  line-height: 1.12;
-  letter-spacing: -0.025em;
-  margin-bottom: 18px;
-}
-
-.hero-accent {
-  color: var(--primary-accent);
-}
+/* ==========================================================
+   HERO TYPEWRITER
+   ========================================================== */
 
 .hero-typewriter {
   display: inline-flex;
   align-items: center;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 6px;
   font-family: var(--font-family-mono);
   font-size: var(--font-sm);
@@ -222,29 +180,16 @@
   100% {
     opacity: 1;
   }
+
   50% {
     opacity: 0;
   }
 }
 
-.hero-sub {
-  font-size: clamp(1rem, 1.35vw, 1.18rem);
-  color: var(--text-secondary);
-  max-width: 680px;
-  margin: 0 auto 28px;
-  line-height: 1.7;
-}
+/* ==========================================================
+   BOTTOM SLIDER CONTROLS
+   ========================================================== */
 
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
-  margin-bottom: 40px;
-}
-
-/* 4-Domain Quick Strip */
-/* Bottom Slider Controls (Active Domain Pill + Dots) */
 .hero-slider-controls {
   position: absolute;
   left: 50%;
@@ -254,10 +199,13 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center;
   gap: 12px;
   width: max-content;
   max-width: calc(100% - var(--gutter) * 2);
 }
+
+/* Active Domain Pill */
 
 .hero-active-slide-pill {
   display: inline-flex;
@@ -274,7 +222,10 @@
   font-weight: var(--fw-medium);
   color: var(--text-head);
   cursor: pointer;
-  transition: transform var(--transition-fast), border-color var(--transition-fast);
+  transition:
+    transform var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
 }
 
 .hero-active-slide-pill:hover {
@@ -285,6 +236,8 @@
 .hero-active-slide-pill i {
   color: var(--primary-accent);
 }
+
+/* Slider Navigation Dots */
 
 .hero-dots {
   display: inline-flex;
