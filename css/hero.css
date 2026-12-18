@@ -30,17 +30,16 @@
    HERO CONTENT
    ========================================================== */
 
-.hero-title {
-  width: 100%;
-  max-width: 680px;
-  font-size: clamp(2.1rem, 4.4vw, 3.8rem);
-  font-weight:150;
-  font-weight: var(--fw-medium);
-  line-height: 1.12;
-  letter-spacing: -0.025em;
-  margin-bottom: 18px;
-  text-align: left;
-}
+   .hero-title {
+    width: 100%;
+    max-width: 680px;
+    font-size: clamp(2.1rem, 4.4vw, 3.8rem);
+    font-weight: 200;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    margin-bottom: 18px;
+    text-align: left;
+  }
 
 .hero-sub {
   width: 100%;
@@ -51,7 +50,7 @@
   /* line-height: 1.7; */
   /* text-align: justify; */
   text-align-last: left;
-  font-weight:150;
+  font-weight:200;
 }
 
 .hero-accent {
