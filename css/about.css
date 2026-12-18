@@ -34,8 +34,7 @@ section.cta-band {
 
 #about {
   min-height: var(--section-min-height);
-  padding-top: var(--section-pad-bottom);
-  padding-bottom: clamp(120px, 18vh, 200px);
+
 }
 
 .about-grid {

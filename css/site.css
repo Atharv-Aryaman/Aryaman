@@ -183,8 +183,8 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  /* padding-top: var(--section-pad-top); */
-  padding-bottom: var(--section-pad-bottom);
+  padding-top: var(--section-pad-top);
+  padding-bottom: clamp(96px, 14vh, 150px);
   scroll-margin-top: var(--section-scroll-margin);
 }
 
