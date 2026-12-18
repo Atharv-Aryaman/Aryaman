@@ -68,7 +68,7 @@ body {
   pointer-events: none;
 }
 
-body::before {
+/* body::before {
   content: "";
   position: fixed;
   inset: 0;
@@ -115,7 +115,7 @@ body::before {
       rgba(238, 244, 253, 0.85) 55%,
       rgba(222, 234, 252, 0.78) 100%
     );
-}
+} */
 
 /* Top Scroll Progress Bar */
 .scroll-progress-bar {
