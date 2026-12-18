@@ -93,8 +93,8 @@ section.cta-band {
 
 .num-tile .lbl {
   font-size: var(--font-sm); /* 0.84rem, or use var(--font-md) for 0.92rem */
-  color: var(--text-secondary);
-  font-weight: var(--fw-light);
+  color: var(--text-primary);
+  font-weight: var(--fw-medium);
 }
 
 @media (max-width: 900px) {

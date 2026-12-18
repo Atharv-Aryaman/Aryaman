@@ -125,7 +125,7 @@
 .exp-item h3 {
   font-size: clamp(1.2rem, 1.8vw, 1.65rem);
   font-weight: var(--fw-medium); /* use var(--fw-normal) if you want it lighter */
-  color: rgb(88, 86, 86);
+  color: var(--text-secondary);
 }
 
 .exp-desc {

@@ -216,8 +216,8 @@
   --surface-icon: rgba(11, 31, 77, 0.06);
   --surface-track: rgba(11, 31, 77, 0.08);
 
-  --text-primary: #1d2433;
-  --text-secondary: #4a5568;
+  --text-primary: #000000;       /* replaces rgb(0, 0, 0) */
+  --text-secondary: #585656; 
   --text-muted: #64748b;
   --text-head: #0b1f4d;
 
@@ -276,7 +276,7 @@
   --nav-shadow:
     inset 0 1px 1.5px 0 rgba(255, 255, 255, 0.9),
     0 16px 36px -8px rgba(11, 31, 77, 0.12);
-  --nav-link-color: #4a5568;
+    --nav-link-color: #000000; 
   --nav-link-hover-color: #0b1f4d;
   --nav-link-hover-bg: rgba(11, 31, 77, 0.06);
   --nav-link-hover-border: rgba(11, 31, 77, 0.14);
