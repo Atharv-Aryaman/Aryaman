@@ -123,9 +123,9 @@
 }
 
 .exp-item h3 {
-  font-size: clamp(1.2rem, 1.8vw, 1.45rem);
-  font-weight: var(--fw-light); /* use var(--fw-normal) if you want it lighter */
-  color: var(--text-head);
+  font-size: clamp(1.2rem, 1.8vw, 1.65rem);
+  font-weight: var(--fw-medium); /* use var(--fw-normal) if you want it lighter */
+  color: rgb(88, 86, 86);
 }
 
 .exp-desc {
@@ -133,7 +133,7 @@
   font-size: 1rem;
   font-weight: var(--fw-light);
   letter-spacing: 0.01em;
-  color: var(--text-primary);
+  color: rgb(0, 0, 0);
   line-height: 1.7;
   text-align: left;
 }

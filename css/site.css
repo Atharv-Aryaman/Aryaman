@@ -213,7 +213,7 @@ section {
 }
 
 .sec-title {
-  font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+  font-size: clamp(1.85rem, 3.2vw, 5rem);
   font-weight: var(--fw-light);
   line-height: 1.12;
   letter-spacing: -0.025em;
