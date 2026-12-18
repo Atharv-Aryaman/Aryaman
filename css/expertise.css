@@ -116,30 +116,44 @@
 
 .exp-list {
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  margin-top: var(--space-xs);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: var(--space-sm);
   padding: 0;
 }
 
 .exp-list li {
-  position: relative;
-  padding-left: 16px;
-  font-size: var(--font-sm);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: var(--radius-lg);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
+  font-size: var(--font-xs);
+  font-weight: var(--fw-medium);
   color: var(--text-primary);
-  line-height: 1.5;
+  line-height: 1.4;
+  transition:
+    border-color var(--transition-fast),
+    background var(--transition-fast);
 }
 
 .exp-list li::before {
   content: "";
-  position: absolute;
-  left: 0;
-  top: 0.55em;
+  flex-shrink: 0;
   width: 6px;
   height: 6px;
+  margin-top: 0.45em;
   border-radius: 50%;
   background: var(--primary-accent);
+  box-shadow: 0 0 8px rgba(242, 106, 10, 0.55);
+}
+
+.exp-card:hover .exp-list li {
+  border-color: var(--border-strong);
+  background: var(--glass-bg-hover);
 }
 
 .exp-arrow {
@@ -181,5 +195,11 @@
 
   .exp-body {
     padding: var(--space-xs);
+  }
+}
+
+@media (max-width: 560px) {
+  .exp-list {
+    grid-template-columns: 1fr;
   }
 }
