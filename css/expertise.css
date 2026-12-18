@@ -129,13 +129,13 @@
 }
 
 .exp-desc {
-  font-size: var(--font-md);
+  width: 100%;
+  font-size: 1rem;
   font-weight: var(--fw-light);
-  color: var(--text-secondary);
-  line-height: 1.68;
-  max-width:72ch;
-  text-align: justify;
-  text-align-last: left;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+  line-height: 1.7;
+  text-align: left;
 }
 
 .exp-link {
