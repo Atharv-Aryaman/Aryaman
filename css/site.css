@@ -225,7 +225,7 @@ section {
   font-size: clamp(1rem, 1.15vw, 1.08rem); /* never below 16px */
   font-weight: var(--fw-light);
   letter-spacing: 0.01em;
-  color: var(--text-secondary);
+  color: var(--text-head);
   line-height: 1.7;
 }
 
