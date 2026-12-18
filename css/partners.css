@@ -22,40 +22,36 @@
 }
 
 .partner-slot {
-  height: 100px;
-  padding: 18px 24px;
-  border-radius: var(--radius-xl);
-  background: var(--surface-subtle);
-  border: 1px solid var(--border-subtle);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition:
-    border-color var(--transition-fast),
-    background var(--transition-fast),
-    transform var(--transition-fast);
-}
-
-.partner-slot:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent-soft-border);
-  background: var(--glass-bg-hover);
-}
-
-.partner-slot img {
-    max-height: 64px;
-  max-width: 100%;
-  width: auto;
-  height: auto;
-  display: block;
-  object-fit: contain;
-  opacity: 0.85;
-  transition: opacity var(--transition-fast);
-}
-
-.partner-slot:hover img {
-  opacity: 1;
-}
+    height: 72px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* use center if you want each logo centered in its column */
+    transition: transform var(--transition-fast);
+  }
+  
+  .partner-slot:hover {
+    transform: translateY(-2px);
+  }
+  
+  .partner-slot img {
+    max-height: 48px;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    border-radius: 6px; /* softens corners on dMonk & Pyramid white-background logos */
+    opacity: 0.88;
+    transition: opacity var(--transition-fast);
+  }
+  
+  .partner-slot:hover img {
+    opacity: 1;
+  }
 
 @media (max-width: 900px) {
   .partners-grid {
