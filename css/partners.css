@@ -15,21 +15,23 @@
 }
 
 .partners-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: var(--space-lg);
-  align-items: center;
-}
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(24px, 4vw, 48px);
+  }
 
-.partner-slot {
-    height: 72px;
+  .partner-slot {
+    height: 96px;
     padding: 0;
     background: transparent;
     border: none;
     border-radius: 0;
     display: flex;
     align-items: center;
-    justify-content: flex-start; /* use center if you want each logo centered in its column */
+    justify-content: center;
+    flex: 0 1 auto;
     transition: transform var(--transition-fast);
   }
   
@@ -38,13 +40,13 @@
   }
   
   .partner-slot img {
-    max-height: 48px;
-    max-width: 100%;
+    max-height: 60px;
+    max-width: 190px; /* keeps wide logos from dominating narrow ones */
     width: auto;
     height: auto;
     display: block;
     object-fit: contain;
-    border-radius: 6px; /* softens corners on dMonk & Pyramid white-background logos */
+    border-radius: 6px;
     opacity: 0.88;
     transition: opacity var(--transition-fast);
   }
@@ -64,3 +66,10 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+@media (max-width: 720px) {
+    .partners-grid {
+      justify-content: flex-start;
+      gap: var(--space-xl);
+    }
+  }
