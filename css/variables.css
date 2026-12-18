@@ -60,7 +60,9 @@
   --font-3xl: 2.15rem;
   --font-4xl: 3rem;
 
-  --fw-light: 300;
+  --fw-slim:100;
+  --fw-light:200;
+  --fw-lighter: 300;
   --fw-normal: 400;
   --fw-medium: 500;
   --fw-semibold: 600;
