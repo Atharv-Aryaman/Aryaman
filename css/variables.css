@@ -68,7 +68,7 @@
 
   /* LAYOUT & TRANSITIONS */
   --navbar-height: 78px;
-  --logo-height:23px;
+  --logo-height:27px;
   --max-width: 1200px;
   --gutter: max(18px, env(safe-area-inset-left, 0px));
   --gutter-r: max(18px, env(safe-area-inset-right, 0px));
