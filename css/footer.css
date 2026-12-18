@@ -2,28 +2,32 @@
    UNIFIED GLASS FOOTER
    ========================================================== */
 
-.site-footer {
-  width: min(var(--max-width), calc(100% - var(--gutter) * 2));
-  margin: var(--space-xl) auto var(--space-2xl);
-  border-radius: var(--radius-2xl);
-  background: var(--footer-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: var(--footer-border);
-  box-shadow: var(--footer-shadow);
-  padding: var(--space-xl) var(--space-2xl);
-  position: relative;
-  z-index: 10;
-}
-
-.foot {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: var(--space-lg) var(--space-xl);
-}
-
+   .site-footer {
+    width: 100%;
+    margin: var(--space-xl) 0 0;
+    border-radius: 0;
+    background: var(--nav-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: none;
+    border-top: 1px solid var(--border-subtle);
+    box-shadow: 0 -10px 30px -12px rgba(0, 0, 0, 0.35);
+    padding: var(--space-xl) 0;
+    position: relative;
+    z-index: 10;
+  }
+  
+  .foot {
+    width: min(var(--max-width), 100%);
+    margin-inline: auto;
+    padding-left: var(--gutter);
+    padding-right: var(--gutter-r);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-lg) var(--space-xl);
+  }
 .foot-brand {
   display: flex;
   flex-direction: column;
@@ -191,7 +195,7 @@
 
 @media (max-width: 768px) {
   .site-footer {
-    padding: var(--space-lg);
+    padding: var(--space-lg) 0;
   }
   .foot {
     flex-direction: column;
