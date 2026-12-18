@@ -33,9 +33,9 @@ section.cta-band {
 }
 
 #about {
-  min-height: auto;
-  padding-top: clamp(48px, 8vh, 88px);
-  padding-bottom: clamp(48px, 8vh, 88px);
+  min-height: 100vh;
+  /* padding-top: var(--hero-pad-top); */
+  padding-bottom: var(--section-pad-bottom);
 }
 
 .about-grid {

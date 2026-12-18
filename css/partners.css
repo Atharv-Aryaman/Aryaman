@@ -2,11 +2,11 @@
    CUSTOMERS & PARTNERS STRIP
    ========================================================== */
 
-#partners {
-  min-height: auto;
-  padding-top: clamp(56px, 9vh, 96px);    
-  padding-bottom: clamp(64px, 10vh, 110px);
-}
+   #partners {
+    min-height: 100vh;
+    padding-top: var(--hero-pad-top);
+    padding-bottom: var(--section-pad-bottom);
+  }
 
 #partners .partners-sec-head {
   text-align: left;

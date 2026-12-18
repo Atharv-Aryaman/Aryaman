@@ -110,6 +110,11 @@
   transform: scale(1);
 }
 
+.hero-bg-slide[data-domain="software"].is-active {
+  opacity: 0.35; 
+  filter: saturate(0.7) contrast(0.9);
+}
+
 /* ==========================================================
    HERO PILL
    ========================================================== */

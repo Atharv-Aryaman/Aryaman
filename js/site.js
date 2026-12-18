@@ -380,7 +380,12 @@
 
       function setDomain(domain) {
         slides.forEach(function (slide) {
-          slide.classList.toggle("is-active", slide.getAttribute("data-domain") === domain);
+          var isMatch = slide.getAttribute("data-domain") === domain;
+          if (isMatch && slide.dataset.bg) {
+            slide.style.backgroundImage = "url('" + slide.dataset.bg + "')";
+            slide.removeAttribute("data-bg");
+          }
+          slide.classList.toggle("is-active", isMatch);
         });
         dots.forEach(function (dot) {
           dot.classList.toggle("is-active", dot.getAttribute("data-hero-domain") === domain);
