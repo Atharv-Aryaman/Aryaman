@@ -73,3 +73,12 @@
       gap: var(--space-xl);
     }
   }
+
+  /* :root .hira-logo,
+:root[data-theme="dark"] .hira-logo {
+  filter: invert(1) hue-rotate(180deg) brightness(1.15);
+}
+
+:root[data-theme="light"] .hira-logo {
+  filter: none;
+} */
