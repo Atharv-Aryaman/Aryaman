@@ -83,7 +83,8 @@ header.header-floating.is-scrolled {
 .nav-links {
   flex: 1;
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
+
 }
 
 /* Nav Links */
