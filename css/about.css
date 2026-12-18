@@ -56,13 +56,13 @@ section.cta-band {
   margin-bottom: 0;
 }
 
-.about-text {
+/* .about-text {
   font-size: clamp(0.95rem, 1.1vw, 1.05rem);
   font-weight: var(--fw-light);
   color: var(--text-secondary);
   line-height: 1.7;
   max-width: 52ch;
-}
+} */
 
 .num-tiles {
   display: grid;

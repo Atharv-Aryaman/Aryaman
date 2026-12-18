@@ -95,10 +95,10 @@
 }
 
 .prod-body p {
-  font-size: var(--font-sm);
-  font-weight: var(--fw-light); /* 300 */
+  font-size: var(--font-md);
+  font-weight: var(--fw-normal);
   color: var(--text-secondary);
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 .prod-cta {

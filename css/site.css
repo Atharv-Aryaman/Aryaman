@@ -220,11 +220,13 @@ section {
   margin-bottom: var(--space-sm);
 }
 
-.sec-sub {
-  font-size: clamp(0.95rem, 1.1vw, 1.05rem); /* slightly smaller than .hero-sub */
-  font-weight: var(--fw-light);              /* 300 — matches .hero-sub */
+.sec-sub,
+.about-text {
+  font-size: clamp(1rem, 1.15vw, 1.08rem); /* never below 16px */
+  font-weight: var(--fw-light);
+  letter-spacing: 0.01em;
   color: var(--text-secondary);
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 /* Scroll Reveal */
