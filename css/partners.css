@@ -4,8 +4,8 @@
 
 #partners {
   min-height: auto;
-  padding-top: clamp(32px, 5vh, 56px);
-  padding-bottom: clamp(48px, 8vh, 84px);
+  padding-top: clamp(56px, 9vh, 96px);    
+  padding-bottom: clamp(64px, 10vh, 110px);
 }
 
 #partners .partners-sec-head {
@@ -22,8 +22,8 @@
 }
 
 .partner-slot {
-  height: 80px;
-  padding: 16px 22px;
+  height: 100px;
+  padding: 18px 24px;
   border-radius: var(--radius-xl);
   background: var(--surface-subtle);
   border: 1px solid var(--border-subtle);
@@ -43,7 +43,7 @@
 }
 
 .partner-slot img {
-  max-height: 44px;
+    max-height: 64px;
   max-width: 100%;
   width: auto;
   height: auto;
