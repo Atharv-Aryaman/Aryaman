@@ -3,9 +3,9 @@
    ========================================================== */
 
    #partners {
-    min-height: 100vh;
-    padding-top: var(--hero-pad-top);
-    padding-bottom: var(--section-pad-bottom);
+    min-height: var(--section-min-height);
+  padding-top: var(--section-pad-bottom);
+  padding-bottom: clamp(120px, 18vh, 200px);
   }
 
 #partners .partners-sec-head {
