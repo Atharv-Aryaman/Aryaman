@@ -1,17 +1,24 @@
 /* ==========================================================
-   EXPERTISE SECTION (4 GLOBAL DOMAINS)
+   EXPERTISE SECTION (4 GLOBAL DOMAINS — ZIGZAG LAYOUT)
    ========================================================== */
 
+#expertise {
+  padding-top: var(--section-pad-bottom);
+}
+
 .exp-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-direction: column;
   gap: var(--space-lg);
 }
 
 .exp-card {
   position: relative;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--space-xl);
+  padding: var(--space-lg);
   overflow: hidden;
   border-radius: var(--radius-2xl);
   background: var(--glass-bg);
@@ -26,15 +33,25 @@
 }
 
 .exp-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-4px);
   border: var(--glass-border-hover);
   box-shadow: var(--shadow-glass-hover);
 }
 
+/* Alternate every even row: text on left, image on right */
+.exp-card:nth-child(even) .exp-media {
+  order: 2;
+}
+
+.exp-card:nth-child(even) .exp-body {
+  order: 1;
+}
+
 .exp-media {
   position: relative;
-  aspect-ratio: 16 / 11;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
+  border-radius: var(--radius-xl);
 }
 
 .exp-media img {
@@ -46,7 +63,7 @@
 }
 
 .exp-card:hover .exp-media img {
-  transform: scale(1.06);
+  transform: scale(1.05);
 }
 
 .exp-media::after {
@@ -54,25 +71,25 @@
   position: absolute;
   inset: 0;
   background: var(--media-vignette);
+  pointer-events: none;
 }
 
 .exp-body {
-  padding: var(--space-lg);
+  padding: var(--space-sm) var(--space-md);
   display: flex;
   flex-direction: column;
   gap: var(--space-sm);
-  flex: 1;
 }
 
 .exp-head {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-sm);
+  justify-content: flex-start;
+  gap: var(--space-md);
 }
 
 .exp-head h3 {
-  font-size: var(--font-lg);
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
   font-weight: var(--fw-semibold);
 }
 
@@ -92,14 +109,43 @@
 }
 
 .exp-desc {
-  font-size: var(--font-xs);
+  font-size: var(--font-sm);
   color: var(--text-secondary);
-  line-height: 1.55;
+  line-height: 1.6;
+}
+
+.exp-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: var(--space-xs);
+  padding: 0;
+}
+
+.exp-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: var(--font-sm);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.exp-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary-accent);
 }
 
 .exp-arrow {
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
+  font-size: 0.9rem;
   border-radius: var(--radius-pill);
   background: var(--accent-soft-bg);
   border: 1px solid var(--accent-soft-border);
@@ -120,14 +166,20 @@
   color: #ffffff;
 }
 
-@media (max-width: 1024px) {
-  .exp-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 560px) {
-  .exp-grid {
+/* Stack cleanly on tablets/mobile (image always on top) */
+@media (max-width: 860px) {
+  .exp-card {
     grid-template-columns: 1fr;
+    gap: var(--space-md);
+    padding: var(--space-md);
+  }
+
+  .exp-card:nth-child(even) .exp-media,
+  .exp-card:nth-child(even) .exp-body {
+    order: 0;
+  }
+
+  .exp-body {
+    padding: var(--space-xs);
   }
 }
