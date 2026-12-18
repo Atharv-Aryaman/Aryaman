@@ -213,15 +213,16 @@ section {
 }
 
 .sec-title {
-  font-size: clamp(1.75rem, 3vw, 2.5rem);
-  font-weight: var(--fw-bold);
-  line-height: 1.18;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.85rem, 3.2vw, 2.75rem); /* ~72% of .hero-title */
+  font-weight: var(--fw-light);              /* 300 — matches .hero-title */
+  line-height: 1.15;
+  letter-spacing: -0.025em;
   margin-bottom: var(--space-sm);
 }
 
 .sec-sub {
-  font-size: var(--font-base);
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem); /* slightly smaller than .hero-sub */
+  font-weight: var(--fw-light);              /* 300 — matches .hero-sub */
   color: var(--text-secondary);
   line-height: 1.65;
 }

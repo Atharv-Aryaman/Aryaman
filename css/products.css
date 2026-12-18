@@ -11,7 +11,7 @@
     margin: 0 0 clamp(28px, 4vh, 44px) 0;
     max-width: 720px;
   }
-  
+
 
 .prod-grid {
   display: grid;
@@ -90,12 +90,13 @@
 }
 
 .prod-body h3 {
-  font-size: var(--font-xl);
-  font-weight: var(--fw-bold);
+  font-size: clamp(1.15rem, 1.5vw, 1.3rem);
+  font-weight: var(--fw-normal); /* 400 */
 }
 
 .prod-body p {
   font-size: var(--font-sm);
+  font-weight: var(--fw-light); /* 300 */
   color: var(--text-secondary);
   line-height: 1.6;
 }

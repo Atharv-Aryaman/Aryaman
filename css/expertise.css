@@ -41,16 +41,16 @@
 }
 
 .exp-item h3 {
-  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
-  font-weight: var(--fw-semibold);
+  font-size: clamp(1.15rem, 1.5vw, 1.35rem);
+  font-weight: var(--fw-normal); /* 400 */
   color: var(--text-head);
 }
 
 .exp-desc {
   font-size: var(--font-sm);
+  font-weight: var(--fw-light); /* 300 */
   color: var(--text-secondary);
   line-height: 1.65;
-  flex: 1;
 }
 
 .exp-link {
