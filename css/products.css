@@ -2,19 +2,19 @@
    SOLUTIONS / PRODUCTS SECTION (3-ROW ICON + TEXT LIST)
    ========================================================== */
 
-#products {
+#solutions {
   min-height: auto;
   padding-top: clamp(56px, 8vh, 88px);
   padding-bottom: clamp(56px, 8vh, 88px);
 }
 
-#products .prod-sec-head {
+#solutions .prod-sec-head {
   text-align: left;
   margin: 0 0 clamp(32px, 5vh, 52px) 0;
   max-width: none;
 }
 
-#products .prod-sec-head .sec-sub {
+#solutions .prod-sec-head .sec-sub {
   max-width: none;
 }
 
