@@ -132,8 +132,6 @@ header.header-floating.is-scrolled {
 .nav-links a:hover,
 .nav-links a.active {
   color: var(--nav-link-hover-color);
-  background: var(--nav-link-hover-bg);
-  border-color: var(--nav-link-hover-border);
 }
 
 .nav-links a:hover::after,
