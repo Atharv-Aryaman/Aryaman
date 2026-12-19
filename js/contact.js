@@ -10,7 +10,7 @@
     var form = document.getElementById("inquiryForm");
     var statusEl = document.getElementById("inquiryStatus");
     var whatsappBtn = document.getElementById("inquiryWhatsApp");
-var whatsappNumber = "919573123456"; // Replace with your WhatsApp number in international format
+var whatsappNumber = "918459770943"; // Replace with your WhatsApp number in international format
 
     if (!modal || !dialog || !form || !statusEl) return;
 
